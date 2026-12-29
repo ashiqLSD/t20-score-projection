@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import mimetypes
+import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
@@ -167,10 +168,11 @@ def create_server(host: str = config.DEFAULT_HOST, port: int = config.DEFAULT_PO
 
 
 def main() -> None:
-    host = config.DEFAULT_HOST
-    port = config.DEFAULT_PORT
+    port_env = os.environ.get("PORT")
+    host = os.environ.get("HOST", "0.0.0.0" if port_env else config.DEFAULT_HOST)
+    port = int(port_env) if port_env else config.DEFAULT_PORT
     server = create_server(host=host, port=port)
-    print(f"T20 Score Projection server running at http://{host}:{port}")
+    print(f"T20 Score Projection server running at http://{host}:{port}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
