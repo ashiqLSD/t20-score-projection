@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "M11-I1",
+    "match_id": 11,
+    "innings": 1,
+    "batting_team": "England",
+    "bowling_team": "India",
+    "venue": "Wankhede Stadium, Mumbai",
+    "pitch_type": "Slow / Two-Paced",
+    "dew": 1,
+    "target": 0,
+    "actual_final_score": 97,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 14,
+        "wickets": 0,
+        "pred_ensemble": 189.8,
+        "pred_gbr": 198.6,
+        "pred_rf": 184.2,
+        "pred_ridge": 186.7,
+        "pred_crr": 280.0
+      },
+      {
+        "over": 2,
+        "score": 17,
+        "wickets": 2,
+        "pred_ensemble": 165.1,
+        "pred_gbr": 170.1,
+        "pred_rf": 159.4,
+        "pred_ridge": 166.0,
+        "pred_crr": 170.0
+      },
+      {
+        "over": 3,
+        "score": 28,
+        "wickets": 2,
+        "pred_ensemble": 170.5,
+        "pred_gbr": 176.2,
+        "pred_rf": 163.7,
+        "pred_ridge": 171.9,
+        "pred_crr": 186.7
+      },
+      {
+        "over": 4,
+        "score": 31,
+        "wickets": 4,
+        "pred_ensemble": 143.0,
+        "pred_gbr": 136.8,
+        "pred_rf": 140.9,
+        "pred_ridge": 151.3,
+        "pred_crr": 155.0
+      },
+      {
+        "over": 5,
+        "score": 38,
+        "wickets": 4,
+        "pred_ensemble": 144.6,
+        "pred_gbr": 142.0,
+        "pred_rf": 139.8,
+        "pred_ridge": 152.2,
+        "pred_crr": 152.0
+      },
+      {
+        "over": 6,
+        "score": 41,
+        "wickets": 4,
+        "pred_ensemble": 143.4,
+        "pred_gbr": 141.4,
+        "pred_rf": 139.8,
+        "pred_ridge": 149.1,
+        "pred_crr": 136.7
+      },
+      {
+        "over": 7,
+        "score": 46,
+        "wickets": 5,
+        "pred_ensemble": 129.7,
+        "pred_gbr": 122.7,
+        "pred_rf": 127.5,
+        "pred_ridge": 139.0,
+        "pred_crr": 131.4
+      },
+      {
+        "over": 8,
+        "score": 56,
+        "wickets": 5,
+        "pred_ensemble": 136.4,
+        "pred_gbr": 133.3,
+        "pred_rf": 132.7,
+        "pred_ridge": 143.3,
+        "pred_crr": 140.0
+      },
+      {
+        "over": 9,
+        "score": 65,
+        "wickets": 5,
+        "pred_ensemble": 141.6,
+        "pred_gbr": 139.8,
+        "pred_rf": 136.4,
+        "pred_ridge": 148.9,
+        "pred_crr": 144.4
+      },
+      {
+        "over": 10,
+        "score": 70,
+        "wickets": 6,
+        "pred_ensemble": 130.0,
+        "pred_gbr": 126.4,
+        "pred_rf": 124.9,
+        "pred_ridge": 138.9,
+        "pred_crr": 140.0
+      },
+      {
+        "over": 11,
+        "score": 72,
+        "wickets": 6,
+        "pred_ensemble": 128.0,
+        "pred_gbr": 126.2,
+        "pred_rf": 123.5,
+        "pred_ridge": 134.5,
+        "pred_crr": 130.9
+      },
+      {
+        "over": 12,
+        "score": 85,
+        "wickets": 6,
+        "pred_ensemble": 135.3,
+        "pred_gbr": 129.7,
+        "pred_rf": 134.2,
+        "pred_ridge": 142.0,
+        "pred_crr": 141.7
+      },
+      {
+        "over": 13,
+        "score": 87,
+        "wickets": 6,
+        "pred_ensemble": 133.3,
+        "pred_gbr": 131.6,
+        "pred_rf": 130.6,
+        "pred_ridge": 137.8,
+        "pred_crr": 133.8
+      },
+      {
+        "over": 14,
+        "score": 89,
+        "wickets": 6,
+        "pred_ensemble": 128.2,
+        "pred_gbr": 125.2,
+        "pred_rf": 126.4,
+        "pred_ridge": 133.3,
+        "pred_crr": 127.1
+      },
+      {
+        "over": 15,
+        "score": 94,
+        "wickets": 8,
+        "pred_ensemble": 115.1,
+        "pred_gbr": 113.2,
+        "pred_rf": 114.8,
+        "pred_ridge": 117.4,
+        "pred_crr": 125.3
+      },
+      {
+        "over": 16,
+        "score": 97,
+        "wickets": 9,
+        "pred_ensemble": 109.4,
+        "pred_gbr": 106.9,
+        "pred_rf": 109.2,
+        "pred_ridge": 112.2,
+        "pred_crr": 121.2
+      }
+    ]
+  },
+  {
+    "id": "M20-I1",
+    "match_id": 20,
+    "innings": 1,
+    "batting_team": "England",
+    "bowling_team": "Australia",
+    "venue": "Kensington Oval, Barbados",
+    "pitch_type": "Seaming",
+    "dew": 0,
+    "target": 0,
+    "actual_final_score": 220,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 16,
+        "wickets": 0,
+        "pred_ensemble": 177.7,
+        "pred_gbr": 171.5,
+        "pred_rf": 179.7,
+        "pred_ridge": 181.9,
+        "pred_crr": 320.0
+      },
+      {
+        "over": 2,
+        "score": 22,
+        "wickets": 0,
+        "pred_ensemble": 178.7,
+        "pred_gbr": 183.0,
+        "pred_rf": 175.1,
+        "pred_ridge": 178.1,
+        "pred_crr": 220.0
+      },
+      {
+        "over": 3,
+        "score": 37,
+        "wickets": 0,
+        "pred_ensemble": 189.2,
+        "pred_gbr": 190.4,
+        "pred_rf": 189.2,
+        "pred_ridge": 188.0,
+        "pred_crr": 246.7
+      },
+      {
+        "over": 4,
+        "score": 51,
+        "wickets": 0,
+        "pred_ensemble": 191.9,
+        "pred_gbr": 188.5,
+        "pred_rf": 191.3,
+        "pred_ridge": 195.8,
+        "pred_crr": 255.0
+      },
+      {
+        "over": 5,
+        "score": 62,
+        "wickets": 0,
+        "pred_ensemble": 198.8,
+        "pred_gbr": 195.9,
+        "pred_rf": 200.3,
+        "pred_ridge": 200.0,
+        "pred_crr": 248.0
+      },
+      {
+        "over": 6,
+        "score": 73,
+        "wickets": 0,
+        "pred_ensemble": 202.6,
+        "pred_gbr": 201.0,
+        "pred_rf": 202.7,
+        "pred_ridge": 204.2,
+        "pred_crr": 243.3
+      },
+      {
+        "over": 7,
+        "score": 96,
+        "wickets": 0,
+        "pred_ensemble": 218.9,
+        "pred_gbr": 220.0,
+        "pred_rf": 219.7,
+        "pred_ridge": 217.0,
+        "pred_crr": 274.3
+      },
+      {
+        "over": 8,
+        "score": 104,
+        "wickets": 1,
+        "pred_ensemble": 213.7,
+        "pred_gbr": 211.6,
+        "pred_rf": 217.4,
+        "pred_ridge": 212.0,
+        "pred_crr": 260.0
+      },
+      {
+        "over": 9,
+        "score": 109,
+        "wickets": 1,
+        "pred_ensemble": 212.8,
+        "pred_gbr": 211.5,
+        "pred_rf": 217.1,
+        "pred_ridge": 209.6,
+        "pred_crr": 242.2
+      },
+      {
+        "over": 10,
+        "score": 123,
+        "wickets": 1,
+        "pred_ensemble": 219.0,
+        "pred_gbr": 218.7,
+        "pred_rf": 222.4,
+        "pred_ridge": 215.9,
+        "pred_crr": 246.0
+      },
+      {
+        "over": 11,
+        "score": 132,
+        "wickets": 1,
+        "pred_ensemble": 218.8,
+        "pred_gbr": 218.5,
+        "pred_rf": 220.7,
+        "pred_ridge": 217.0,
+        "pred_crr": 240.0
+      },
+      {
+        "over": 12,
+        "score": 135,
+        "wickets": 1,
+        "pred_ensemble": 214.2,
+        "pred_gbr": 213.6,
+        "pred_rf": 215.9,
+        "pred_ridge": 213.2,
+        "pred_crr": 225.0
+      },
+      {
+        "over": 13,
+        "score": 154,
+        "wickets": 2,
+        "pred_ensemble": 223.6,
+        "pred_gbr": 224.4,
+        "pred_rf": 227.2,
+        "pred_ridge": 219.0,
+        "pred_crr": 236.9
+      },
+      {
+        "over": 14,
+        "score": 161,
+        "wickets": 2,
+        "pred_ensemble": 222.3,
+        "pred_gbr": 224.7,
+        "pred_rf": 224.6,
+        "pred_ridge": 217.3,
+        "pred_crr": 230.0
+      },
+      {
+        "over": 15,
+        "score": 172,
+        "wickets": 2,
+        "pred_ensemble": 225.2,
+        "pred_gbr": 226.0,
+        "pred_rf": 229.7,
+        "pred_ridge": 219.6,
+        "pred_crr": 229.3
+      },
+      {
+        "over": 16,
+        "score": 179,
+        "wickets": 2,
+        "pred_ensemble": 225.7,
+        "pred_gbr": 227.1,
+        "pred_rf": 226.1,
+        "pred_ridge": 223.8,
+        "pred_crr": 223.8
+      },
+      {
+        "over": 17,
+        "score": 190,
+        "wickets": 2,
+        "pred_ensemble": 225.4,
+        "pred_gbr": 225.9,
+        "pred_rf": 225.8,
+        "pred_ridge": 224.6,
+        "pred_crr": 223.5
+      },
+      {
+        "over": 18,
+        "score": 198,
+        "wickets": 3,
+        "pred_ensemble": 220.6,
+        "pred_gbr": 221.1,
+        "pred_rf": 220.9,
+        "pred_ridge": 219.9,
+        "pred_crr": 220.0
+      },
+      {
+        "over": 19,
+        "score": 210,
+        "wickets": 4,
+        "pred_ensemble": 220.1,
+        "pred_gbr": 222.0,
+        "pred_rf": 221.7,
+        "pred_ridge": 216.5,
+        "pred_crr": 221.1
+      }
+    ]
+  },
+  {
+    "id": "M20-I2",
+    "match_id": 20,
+    "innings": 2,
+    "batting_team": "Australia",
+    "bowling_team": "England",
+    "venue": "Kensington Oval, Barbados",
+    "pitch_type": "Seaming",
+    "dew": 0,
+    "target": 221,
+    "actual_final_score": 113,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 5,
+        "wickets": 2,
+        "pred_ensemble": 154.1,
+        "pred_gbr": 157.6,
+        "pred_rf": 151.2,
+        "pred_ridge": 153.5,
+        "pred_crr": 100.0
+      },
+      {
+        "over": 2,
+        "score": 15,
+        "wickets": 3,
+        "pred_ensemble": 146.2,
+        "pred_gbr": 144.7,
+        "pred_rf": 142.1,
+        "pred_ridge": 151.9,
+        "pred_crr": 150.0
+      },
+      {
+        "over": 3,
+        "score": 32,
+        "wickets": 3,
+        "pred_ensemble": 163.0,
+        "pred_gbr": 164.1,
+        "pred_rf": 158.7,
+        "pred_ridge": 166.3,
+        "pred_crr": 213.3
+      },
+      {
+        "over": 4,
+        "score": 50,
+        "wickets": 3,
+        "pred_ensemble": 176.4,
+        "pred_gbr": 175.2,
+        "pred_rf": 174.9,
+        "pred_ridge": 179.2,
+        "pred_crr": 250.0
+      },
+      {
+        "over": 5,
+        "score": 55,
+        "wickets": 4,
+        "pred_ensemble": 164.6,
+        "pred_gbr": 160.3,
+        "pred_rf": 165.1,
+        "pred_ridge": 168.6,
+        "pred_crr": 220.0
+      },
+      {
+        "over": 6,
+        "score": 62,
+        "wickets": 4,
+        "pred_ensemble": 168.8,
+        "pred_gbr": 166.5,
+        "pred_rf": 168.4,
+        "pred_ridge": 171.5,
+        "pred_crr": 206.7
+      },
+      {
+        "over": 7,
+        "score": 63,
+        "wickets": 5,
+        "pred_ensemble": 150.3,
+        "pred_gbr": 146.1,
+        "pred_rf": 149.6,
+        "pred_ridge": 155.4,
+        "pred_crr": 180.0
+      },
+      {
+        "over": 8,
+        "score": 68,
+        "wickets": 5,
+        "pred_ensemble": 150.4,
+        "pred_gbr": 147.7,
+        "pred_rf": 149.1,
+        "pred_ridge": 154.5,
+        "pred_crr": 170.0
+      },
+      {
+        "over": 9,
+        "score": 72,
+        "wickets": 5,
+        "pred_ensemble": 148.0,
+        "pred_gbr": 146.2,
+        "pred_rf": 145.2,
+        "pred_ridge": 152.8,
+        "pred_crr": 160.0
+      },
+      {
+        "over": 10,
+        "score": 78,
+        "wickets": 5,
+        "pred_ensemble": 148.0,
+        "pred_gbr": 145.9,
+        "pred_rf": 144.6,
+        "pred_ridge": 153.8,
+        "pred_crr": 156.0
+      },
+      {
+        "over": 11,
+        "score": 87,
+        "wickets": 6,
+        "pred_ensemble": 144.3,
+        "pred_gbr": 143.6,
+        "pred_rf": 141.8,
+        "pred_ridge": 147.7,
+        "pred_crr": 158.2
+      },
+      {
+        "over": 12,
+        "score": 88,
+        "wickets": 6,
+        "pred_ensemble": 138.1,
+        "pred_gbr": 132.7,
+        "pred_rf": 137.9,
+        "pred_ridge": 143.8,
+        "pred_crr": 146.7
+      },
+      {
+        "over": 13,
+        "score": 98,
+        "wickets": 6,
+        "pred_ensemble": 143.9,
+        "pred_gbr": 141.9,
+        "pred_rf": 143.2,
+        "pred_ridge": 146.7,
+        "pred_crr": 150.8
+      },
+      {
+        "over": 14,
+        "score": 103,
+        "wickets": 6,
+        "pred_ensemble": 142.5,
+        "pred_gbr": 139.2,
+        "pred_rf": 143.4,
+        "pred_ridge": 144.8,
+        "pred_crr": 147.1
+      },
+      {
+        "over": 15,
+        "score": 111,
+        "wickets": 7,
+        "pred_ensemble": 137.7,
+        "pred_gbr": 137.0,
+        "pred_rf": 138.1,
+        "pred_ridge": 138.0,
+        "pred_crr": 148.0
+      },
+      {
+        "over": 16,
+        "score": 112,
+        "wickets": 9,
+        "pred_ensemble": 124.7,
+        "pred_gbr": 124.9,
+        "pred_rf": 124.2,
+        "pred_ridge": 125.1,
+        "pred_crr": 140.0
+      }
+    ]
+  },
+  {
+    "id": "M26-I1",
+    "match_id": 26,
+    "innings": 1,
+    "batting_team": "Bangladesh",
+    "bowling_team": "Netherlands",
+    "venue": "Kensington Oval, Barbados",
+    "pitch_type": "Balanced",
+    "dew": 0,
+    "target": 0,
+    "actual_final_score": 157,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 12,
+        "wickets": 0,
+        "pred_ensemble": 190.2,
+        "pred_gbr": 194.0,
+        "pred_rf": 189.0,
+        "pred_ridge": 187.5,
+        "pred_crr": 240.0
+      },
+      {
+        "over": 2,
+        "score": 14,
+        "wickets": 0,
+        "pred_ensemble": 181.1,
+        "pred_gbr": 185.4,
+        "pred_rf": 179.6,
+        "pred_ridge": 178.2,
+        "pred_crr": 140.0
+      },
+      {
+        "over": 3,
+        "score": 24,
+        "wickets": 0,
+        "pred_ensemble": 183.3,
+        "pred_gbr": 184.7,
+        "pred_rf": 181.8,
+        "pred_ridge": 183.4,
+        "pred_crr": 160.0
+      },
+      {
+        "over": 4,
+        "score": 30,
+        "wickets": 0,
+        "pred_ensemble": 181.5,
+        "pred_gbr": 182.6,
+        "pred_rf": 179.3,
+        "pred_ridge": 182.7,
+        "pred_crr": 150.0
+      },
+      {
+        "over": 5,
+        "score": 35,
+        "wickets": 0,
+        "pred_ensemble": 181.6,
+        "pred_gbr": 181.7,
+        "pred_rf": 182.0,
+        "pred_ridge": 181.0,
+        "pred_crr": 140.0
+      },
+      {
+        "over": 6,
+        "score": 40,
+        "wickets": 0,
+        "pred_ensemble": 176.6,
+        "pred_gbr": 174.9,
+        "pred_rf": 175.3,
+        "pred_ridge": 179.7,
+        "pred_crr": 133.3
+      },
+      {
+        "over": 7,
+        "score": 50,
+        "wickets": 0,
+        "pred_ensemble": 179.5,
+        "pred_gbr": 179.5,
+        "pred_rf": 179.4,
+        "pred_ridge": 179.7,
+        "pred_crr": 142.9
+      },
+      {
+        "over": 8,
+        "score": 55,
+        "wickets": 1,
+        "pred_ensemble": 172.3,
+        "pred_gbr": 171.4,
+        "pred_rf": 173.2,
+        "pred_ridge": 172.4,
+        "pred_crr": 137.5
+      },
+      {
+        "over": 9,
+        "score": 67,
+        "wickets": 1,
+        "pred_ensemble": 177.3,
+        "pred_gbr": 177.5,
+        "pred_rf": 177.1,
+        "pred_ridge": 177.3,
+        "pred_crr": 148.9
+      },
+      {
+        "over": 10,
+        "score": 72,
+        "wickets": 1,
+        "pred_ensemble": 174.8,
+        "pred_gbr": 175.9,
+        "pred_rf": 173.5,
+        "pred_ridge": 174.9,
+        "pred_crr": 144.0
+      },
+      {
+        "over": 11,
+        "score": 76,
+        "wickets": 1,
+        "pred_ensemble": 170.8,
+        "pred_gbr": 171.6,
+        "pred_rf": 169.6,
+        "pred_ridge": 171.3,
+        "pred_crr": 138.2
+      },
+      {
+        "over": 12,
+        "score": 84,
+        "wickets": 1,
+        "pred_ensemble": 168.1,
+        "pred_gbr": 167.2,
+        "pred_rf": 165.6,
+        "pred_ridge": 171.6,
+        "pred_crr": 140.0
+      },
+      {
+        "over": 13,
+        "score": 96,
+        "wickets": 1,
+        "pred_ensemble": 174.7,
+        "pred_gbr": 175.5,
+        "pred_rf": 172.2,
+        "pred_ridge": 176.5,
+        "pred_crr": 147.7
+      },
+      {
+        "over": 14,
+        "score": 101,
+        "wickets": 1,
+        "pred_ensemble": 169.8,
+        "pred_gbr": 170.5,
+        "pred_rf": 165.8,
+        "pred_ridge": 173.3,
+        "pred_crr": 144.3
+      },
+      {
+        "over": 15,
+        "score": 114,
+        "wickets": 1,
+        "pred_ensemble": 173.6,
+        "pred_gbr": 172.7,
+        "pred_rf": 171.7,
+        "pred_ridge": 176.6,
+        "pred_crr": 152.0
+      },
+      {
+        "over": 16,
+        "score": 124,
+        "wickets": 1,
+        "pred_ensemble": 175.4,
+        "pred_gbr": 171.5,
+        "pred_rf": 172.4,
+        "pred_ridge": 182.6,
+        "pred_crr": 155.0
+      },
+      {
+        "over": 17,
+        "score": 131,
+        "wickets": 1,
+        "pred_ensemble": 172.2,
+        "pred_gbr": 167.9,
+        "pred_rf": 169.3,
+        "pred_ridge": 179.5,
+        "pred_crr": 154.1
+      },
+      {
+        "over": 18,
+        "score": 135,
+        "wickets": 1,
+        "pred_ensemble": 164.9,
+        "pred_gbr": 160.1,
+        "pred_rf": 161.5,
+        "pred_ridge": 173.4,
+        "pred_crr": 150.0
+      },
+      {
+        "over": 19,
+        "score": 149,
+        "wickets": 1,
+        "pred_ensemble": 165.8,
+        "pred_gbr": 161.3,
+        "pred_rf": 161.3,
+        "pred_ridge": 175.1,
+        "pred_crr": 156.8
+      }
+    ]
+  },
+  {
+    "id": "M26-I2",
+    "match_id": 26,
+    "innings": 2,
+    "batting_team": "Netherlands",
+    "bowling_team": "Bangladesh",
+    "venue": "Kensington Oval, Barbados",
+    "pitch_type": "Balanced",
+    "dew": 0,
+    "target": 158,
+    "actual_final_score": 157,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 14,
+        "wickets": 0,
+        "pred_ensemble": 178.2,
+        "pred_gbr": 179.9,
+        "pred_rf": 176.4,
+        "pred_ridge": 178.2,
+        "pred_crr": 280.0
+      },
+      {
+        "over": 2,
+        "score": 17,
+        "wickets": 0,
+        "pred_ensemble": 174.2,
+        "pred_gbr": 174.5,
+        "pred_rf": 177.2,
+        "pred_ridge": 170.8,
+        "pred_crr": 170.0
+      },
+      {
+        "over": 3,
+        "score": 27,
+        "wickets": 1,
+        "pred_ensemble": 170.4,
+        "pred_gbr": 169.7,
+        "pred_rf": 171.8,
+        "pred_ridge": 169.7,
+        "pred_crr": 180.0
+      },
+      {
+        "over": 4,
+        "score": 31,
+        "wickets": 1,
+        "pred_ensemble": 165.7,
+        "pred_gbr": 166.3,
+        "pred_rf": 164.3,
+        "pred_ridge": 166.4,
+        "pred_crr": 155.0
+      },
+      {
+        "over": 5,
+        "score": 40,
+        "wickets": 1,
+        "pred_ensemble": 168.8,
+        "pred_gbr": 168.5,
+        "pred_rf": 168.5,
+        "pred_ridge": 169.5,
+        "pred_crr": 160.0
+      },
+      {
+        "over": 6,
+        "score": 43,
+        "wickets": 1,
+        "pred_ensemble": 165.1,
+        "pred_gbr": 165.2,
+        "pred_rf": 164.0,
+        "pred_ridge": 166.1,
+        "pred_crr": 143.3
+      },
+      {
+        "over": 7,
+        "score": 58,
+        "wickets": 1,
+        "pred_ensemble": 173.4,
+        "pred_gbr": 172.1,
+        "pred_rf": 176.6,
+        "pred_ridge": 171.4,
+        "pred_crr": 165.7
+      },
+      {
+        "over": 8,
+        "score": 66,
+        "wickets": 1,
+        "pred_ensemble": 174.0,
+        "pred_gbr": 172.3,
+        "pred_rf": 175.3,
+        "pred_ridge": 174.4,
+        "pred_crr": 165.0
+      },
+      {
+        "over": 9,
+        "score": 68,
+        "wickets": 2,
+        "pred_ensemble": 164.1,
+        "pred_gbr": 163.8,
+        "pred_rf": 165.5,
+        "pred_ridge": 163.0,
+        "pred_crr": 151.1
+      },
+      {
+        "over": 10,
+        "score": 81,
+        "wickets": 2,
+        "pred_ensemble": 170.8,
+        "pred_gbr": 171.6,
+        "pred_rf": 171.9,
+        "pred_ridge": 168.9,
+        "pred_crr": 162.0
+      },
+      {
+        "over": 11,
+        "score": 90,
+        "wickets": 2,
+        "pred_ensemble": 172.1,
+        "pred_gbr": 172.7,
+        "pred_rf": 173.1,
+        "pred_ridge": 170.2,
+        "pred_crr": 163.6
+      },
+      {
+        "over": 12,
+        "score": 93,
+        "wickets": 2,
+        "pred_ensemble": 167.8,
+        "pred_gbr": 167.2,
+        "pred_rf": 169.6,
+        "pred_ridge": 166.5,
+        "pred_crr": 155.0
+      },
+      {
+        "over": 13,
+        "score": 103,
+        "wickets": 3,
+        "pred_ensemble": 164.3,
+        "pred_gbr": 164.8,
+        "pred_rf": 165.8,
+        "pred_ridge": 162.3,
+        "pred_crr": 158.5
+      },
+      {
+        "over": 14,
+        "score": 112,
+        "wickets": 3,
+        "pred_ensemble": 167.4,
+        "pred_gbr": 169.3,
+        "pred_rf": 168.3,
+        "pred_ridge": 164.4,
+        "pred_crr": 160.0
+      },
+      {
+        "over": 15,
+        "score": 119,
+        "wickets": 3,
+        "pred_ensemble": 166.9,
+        "pred_gbr": 167.6,
+        "pred_rf": 169.5,
+        "pred_ridge": 163.5,
+        "pred_crr": 158.7
+      },
+      {
+        "over": 16,
+        "score": 126,
+        "wickets": 3,
+        "pred_ensemble": 167.3,
+        "pred_gbr": 165.4,
+        "pred_rf": 168.5,
+        "pred_ridge": 168.2,
+        "pred_crr": 157.5
+      },
+      {
+        "over": 17,
+        "score": 143,
+        "wickets": 3,
+        "pred_ensemble": 175.2,
+        "pred_gbr": 175.2,
+        "pred_rf": 175.9,
+        "pred_ridge": 174.4,
+        "pred_crr": 168.2
+      },
+      {
+        "over": 18,
+        "score": 146,
+        "wickets": 5,
+        "pred_ensemble": 163.6,
+        "pred_gbr": 164.9,
+        "pred_rf": 166.1,
+        "pred_ridge": 159.7,
+        "pred_crr": 162.2
+      },
+      {
+        "over": 19,
+        "score": 150,
+        "wickets": 5,
+        "pred_ensemble": 158.0,
+        "pred_gbr": 158.6,
+        "pred_rf": 160.2,
+        "pred_ridge": 155.2,
+        "pred_crr": 157.9
+      }
+    ]
+  },
+  {
+    "id": "M27-I1",
+    "match_id": 27,
+    "innings": 1,
+    "batting_team": "England",
+    "bowling_team": "Pakistan",
+    "venue": "Lord's, London",
+    "pitch_type": "Balanced",
+    "dew": 0,
+    "target": 0,
+    "actual_final_score": 111,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 10,
+        "wickets": 1,
+        "pred_ensemble": 174.5,
+        "pred_gbr": 174.8,
+        "pred_rf": 176.1,
+        "pred_ridge": 172.4,
+        "pred_crr": 200.0
+      },
+      {
+        "over": 2,
+        "score": 15,
+        "wickets": 1,
+        "pred_ensemble": 169.0,
+        "pred_gbr": 169.2,
+        "pred_rf": 168.9,
+        "pred_ridge": 168.9,
+        "pred_crr": 150.0
+      },
+      {
+        "over": 3,
+        "score": 23,
+        "wickets": 3,
+        "pred_ensemble": 151.3,
+        "pred_gbr": 150.6,
+        "pred_rf": 146.7,
+        "pred_ridge": 156.7,
+        "pred_crr": 153.3
+      },
+      {
+        "over": 4,
+        "score": 32,
+        "wickets": 4,
+        "pred_ensemble": 142.4,
+        "pred_gbr": 136.1,
+        "pred_rf": 139.5,
+        "pred_ridge": 151.9,
+        "pred_crr": 160.0
+      },
+      {
+        "over": 5,
+        "score": 42,
+        "wickets": 4,
+        "pred_ensemble": 147.7,
+        "pred_gbr": 143.4,
+        "pred_rf": 143.9,
+        "pred_ridge": 156.3,
+        "pred_crr": 168.0
+      },
+      {
+        "over": 6,
+        "score": 49,
+        "wickets": 5,
+        "pred_ensemble": 139.2,
+        "pred_gbr": 132.8,
+        "pred_rf": 135.0,
+        "pred_ridge": 150.0,
+        "pred_crr": 163.3
+      },
+      {
+        "over": 7,
+        "score": 55,
+        "wickets": 5,
+        "pred_ensemble": 140.6,
+        "pred_gbr": 136.6,
+        "pred_rf": 139.0,
+        "pred_ridge": 146.2,
+        "pred_crr": 157.1
+      },
+      {
+        "over": 8,
+        "score": 63,
+        "wickets": 5,
+        "pred_ensemble": 145.3,
+        "pred_gbr": 142.1,
+        "pred_rf": 142.9,
+        "pred_ridge": 151.1,
+        "pred_crr": 157.5
+      },
+      {
+        "over": 9,
+        "score": 71,
+        "wickets": 6,
+        "pred_ensemble": 137.9,
+        "pred_gbr": 132.7,
+        "pred_rf": 135.6,
+        "pred_ridge": 145.6,
+        "pred_crr": 157.8
+      },
+      {
+        "over": 10,
+        "score": 76,
+        "wickets": 6,
+        "pred_ensemble": 136.0,
+        "pred_gbr": 132.5,
+        "pred_rf": 131.4,
+        "pred_ridge": 144.5,
+        "pred_crr": 152.0
+      },
+      {
+        "over": 11,
+        "score": 82,
+        "wickets": 7,
+        "pred_ensemble": 129.5,
+        "pred_gbr": 124.9,
+        "pred_rf": 127.1,
+        "pred_ridge": 136.7,
+        "pred_crr": 149.1
+      },
+      {
+        "over": 12,
+        "score": 85,
+        "wickets": 7,
+        "pred_ensemble": 126.4,
+        "pred_gbr": 120.7,
+        "pred_rf": 125.1,
+        "pred_ridge": 133.5,
+        "pred_crr": 141.7
+      },
+      {
+        "over": 13,
+        "score": 93,
+        "wickets": 7,
+        "pred_ensemble": 129.6,
+        "pred_gbr": 126.3,
+        "pred_rf": 127.7,
+        "pred_ridge": 135.1,
+        "pred_crr": 143.1
+      },
+      {
+        "over": 14,
+        "score": 95,
+        "wickets": 7,
+        "pred_ensemble": 127.5,
+        "pred_gbr": 123.4,
+        "pred_rf": 126.8,
+        "pred_ridge": 132.5,
+        "pred_crr": 135.7
+      },
+      {
+        "over": 15,
+        "score": 98,
+        "wickets": 8,
+        "pred_ensemble": 118.6,
+        "pred_gbr": 116.3,
+        "pred_rf": 118.7,
+        "pred_ridge": 121.0,
+        "pred_crr": 130.7
+      },
+      {
+        "over": 16,
+        "score": 101,
+        "wickets": 8,
+        "pred_ensemble": 121.2,
+        "pred_gbr": 117.2,
+        "pred_rf": 120.9,
+        "pred_ridge": 125.6,
+        "pred_crr": 126.2
+      },
+      {
+        "over": 17,
+        "score": 102,
+        "wickets": 9,
+        "pred_ensemble": 111.9,
+        "pred_gbr": 110.1,
+        "pred_rf": 112.4,
+        "pred_ridge": 113.1,
+        "pred_crr": 120.0
+      }
+    ]
+  },
+  {
+    "id": "M35-I1",
+    "match_id": 35,
+    "innings": 1,
+    "batting_team": "India",
+    "bowling_team": "New Zealand",
+    "venue": "SCG, Sydney",
+    "pitch_type": "Batting Friendly",
+    "dew": 1,
+    "target": 0,
+    "actual_final_score": 240,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 6,
+        "wickets": 0,
+        "pred_ensemble": 202.3,
+        "pred_gbr": 209.6,
+        "pred_rf": 202.9,
+        "pred_ridge": 194.2,
+        "pred_crr": 120.0
+      },
+      {
+        "over": 2,
+        "score": 18,
+        "wickets": 0,
+        "pred_ensemble": 209.3,
+        "pred_gbr": 215.6,
+        "pred_rf": 209.7,
+        "pred_ridge": 202.4,
+        "pred_crr": 180.0
+      },
+      {
+        "over": 3,
+        "score": 28,
+        "wickets": 0,
+        "pred_ensemble": 211.8,
+        "pred_gbr": 213.2,
+        "pred_rf": 215.9,
+        "pred_ridge": 206.2,
+        "pred_crr": 186.7
+      },
+      {
+        "over": 4,
+        "score": 45,
+        "wickets": 0,
+        "pred_ensemble": 219.3,
+        "pred_gbr": 220.8,
+        "pred_rf": 219.0,
+        "pred_ridge": 218.2,
+        "pred_crr": 225.0
+      },
+      {
+        "over": 5,
+        "score": 64,
+        "wickets": 0,
+        "pred_ensemble": 230.6,
+        "pred_gbr": 229.0,
+        "pred_rf": 231.5,
+        "pred_ridge": 231.1,
+        "pred_crr": 256.0
+      },
+      {
+        "over": 6,
+        "score": 76,
+        "wickets": 1,
+        "pred_ensemble": 225.9,
+        "pred_gbr": 222.3,
+        "pred_rf": 226.6,
+        "pred_ridge": 228.8,
+        "pred_crr": 253.3
+      },
+      {
+        "over": 7,
+        "score": 83,
+        "wickets": 1,
+        "pred_ensemble": 223.8,
+        "pred_gbr": 224.1,
+        "pred_rf": 223.1,
+        "pred_ridge": 224.2,
+        "pred_crr": 237.1
+      },
+      {
+        "over": 8,
+        "score": 102,
+        "wickets": 1,
+        "pred_ensemble": 234.6,
+        "pred_gbr": 235.6,
+        "pred_rf": 233.0,
+        "pred_ridge": 235.1,
+        "pred_crr": 255.0
+      },
+      {
+        "over": 9,
+        "score": 117,
+        "wickets": 2,
+        "pred_ensemble": 237.3,
+        "pred_gbr": 238.6,
+        "pred_rf": 238.6,
+        "pred_ridge": 234.7,
+        "pred_crr": 260.0
+      },
+      {
+        "over": 10,
+        "score": 130,
+        "wickets": 2,
+        "pred_ensemble": 240.6,
+        "pred_gbr": 240.1,
+        "pred_rf": 242.4,
+        "pred_ridge": 239.4,
+        "pred_crr": 260.0
+      },
+      {
+        "over": 11,
+        "score": 133,
+        "wickets": 2,
+        "pred_ensemble": 234.4,
+        "pred_gbr": 233.2,
+        "pred_rf": 234.7,
+        "pred_ridge": 235.2,
+        "pred_crr": 241.8
+      },
+      {
+        "over": 12,
+        "score": 153,
+        "wickets": 2,
+        "pred_ensemble": 247.7,
+        "pred_gbr": 249.1,
+        "pred_rf": 248.8,
+        "pred_ridge": 245.1,
+        "pred_crr": 255.0
+      },
+      {
+        "over": 13,
+        "score": 162,
+        "wickets": 2,
+        "pred_ensemble": 245.5,
+        "pred_gbr": 248.1,
+        "pred_rf": 243.4,
+        "pred_ridge": 244.9,
+        "pred_crr": 249.2
+      },
+      {
+        "over": 14,
+        "score": 177,
+        "wickets": 3,
+        "pred_ensemble": 246.3,
+        "pred_gbr": 247.6,
+        "pred_rf": 246.8,
+        "pred_ridge": 244.3,
+        "pred_crr": 252.9
+      },
+      {
+        "over": 15,
+        "score": 187,
+        "wickets": 3,
+        "pred_ensemble": 246.4,
+        "pred_gbr": 248.4,
+        "pred_rf": 246.8,
+        "pred_ridge": 244.0,
+        "pred_crr": 249.3
+      },
+      {
+        "over": 16,
+        "score": 196,
+        "wickets": 3,
+        "pred_ensemble": 246.3,
+        "pred_gbr": 244.7,
+        "pred_rf": 246.3,
+        "pred_ridge": 247.8,
+        "pred_crr": 245.0
+      },
+      {
+        "over": 17,
+        "score": 204,
+        "wickets": 3,
+        "pred_ensemble": 243.9,
+        "pred_gbr": 243.2,
+        "pred_rf": 243.5,
+        "pred_ridge": 245.1,
+        "pred_crr": 240.0
+      },
+      {
+        "over": 18,
+        "score": 215,
+        "wickets": 3,
+        "pred_ensemble": 242.3,
+        "pred_gbr": 242.8,
+        "pred_rf": 240.4,
+        "pred_ridge": 243.7,
+        "pred_crr": 238.9
+      },
+      {
+        "over": 19,
+        "score": 230,
+        "wickets": 3,
+        "pred_ensemble": 245.1,
+        "pred_gbr": 245.2,
+        "pred_rf": 243.1,
+        "pred_ridge": 247.1,
+        "pred_crr": 242.1
+      }
+    ]
+  },
+  {
+    "id": "M35-I2",
+    "match_id": 35,
+    "innings": 2,
+    "batting_team": "New Zealand",
+    "bowling_team": "India",
+    "venue": "SCG, Sydney",
+    "pitch_type": "Batting Friendly",
+    "dew": 1,
+    "target": 241,
+    "actual_final_score": 221,
+    "timeline": [
+      {
+        "over": 1,
+        "score": 3,
+        "wickets": 0,
+        "pred_ensemble": 191.0,
+        "pred_gbr": 192.0,
+        "pred_rf": 193.5,
+        "pred_ridge": 187.2,
+        "pred_crr": 60.0
+      },
+      {
+        "over": 2,
+        "score": 11,
+        "wickets": 0,
+        "pred_ensemble": 191.7,
+        "pred_gbr": 193.6,
+        "pred_rf": 192.0,
+        "pred_ridge": 189.5,
+        "pred_crr": 110.0
+      },
+      {
+        "over": 3,
+        "score": 17,
+        "wickets": 0,
+        "pred_ensemble": 192.4,
+        "pred_gbr": 192.0,
+        "pred_rf": 195.3,
+        "pred_ridge": 189.6,
+        "pred_crr": 113.3
+      },
+      {
+        "over": 4,
+        "score": 33,
+        "wickets": 0,
+        "pred_ensemble": 199.6,
+        "pred_gbr": 196.2,
+        "pred_rf": 200.9,
+        "pred_ridge": 201.5,
+        "pred_crr": 165.0
+      },
+      {
+        "over": 5,
+        "score": 45,
+        "wickets": 0,
+        "pred_ensemble": 201.1,
+        "pred_gbr": 193.7,
+        "pred_rf": 202.4,
+        "pred_ridge": 207.2,
+        "pred_crr": 180.0
+      },
+      {
+        "over": 6,
+        "score": 49,
+        "wickets": 0,
+        "pred_ensemble": 196.0,
+        "pred_gbr": 185.8,
+        "pred_rf": 199.1,
+        "pred_ridge": 203.2,
+        "pred_crr": 163.3
+      },
+      {
+        "over": 7,
+        "score": 55,
+        "wickets": 0,
+        "pred_ensemble": 194.5,
+        "pred_gbr": 187.5,
+        "pred_rf": 197.5,
+        "pred_ridge": 198.4,
+        "pred_crr": 157.1
+      },
+      {
+        "over": 8,
+        "score": 72,
+        "wickets": 0,
+        "pred_ensemble": 204.1,
+        "pred_gbr": 200.4,
+        "pred_rf": 204.0,
+        "pred_ridge": 207.8,
+        "pred_crr": 180.0
+      },
+      {
+        "over": 9,
+        "score": 92,
+        "wickets": 0,
+        "pred_ensemble": 214.9,
+        "pred_gbr": 210.4,
+        "pred_rf": 214.5,
+        "pred_ridge": 219.9,
+        "pred_crr": 204.4
+      },
+      {
+        "over": 10,
+        "score": 112,
+        "wickets": 0,
+        "pred_ensemble": 227.6,
+        "pred_gbr": 221.2,
+        "pred_rf": 230.4,
+        "pred_ridge": 231.0,
+        "pred_crr": 224.0
+      },
+      {
+        "over": 11,
+        "score": 120,
+        "wickets": 0,
+        "pred_ensemble": 226.1,
+        "pred_gbr": 220.0,
+        "pred_rf": 228.7,
+        "pred_ridge": 229.7,
+        "pred_crr": 218.2
+      },
+      {
+        "over": 12,
+        "score": 127,
+        "wickets": 1,
+        "pred_ensemble": 219.6,
+        "pred_gbr": 215.4,
+        "pred_rf": 221.8,
+        "pred_ridge": 221.6,
+        "pred_crr": 211.7
+      },
+      {
+        "over": 13,
+        "score": 137,
+        "wickets": 1,
+        "pred_ensemble": 221.9,
+        "pred_gbr": 221.9,
+        "pred_rf": 221.6,
+        "pred_ridge": 222.3,
+        "pred_crr": 210.8
+      },
+      {
+        "over": 14,
+        "score": 151,
+        "wickets": 1,
+        "pred_ensemble": 225.3,
+        "pred_gbr": 225.5,
+        "pred_rf": 224.2,
+        "pred_ridge": 226.3,
+        "pred_crr": 215.7
+      },
+      {
+        "over": 15,
+        "score": 161,
+        "wickets": 2,
+        "pred_ensemble": 223.0,
+        "pred_gbr": 226.6,
+        "pred_rf": 222.2,
+        "pred_ridge": 220.1,
+        "pred_crr": 214.7
+      },
+      {
+        "over": 16,
+        "score": 172,
+        "wickets": 3,
+        "pred_ensemble": 221.2,
+        "pred_gbr": 221.9,
+        "pred_rf": 221.9,
+        "pred_ridge": 219.7,
+        "pred_crr": 215.0
+      },
+      {
+        "over": 17,
+        "score": 187,
+        "wickets": 3,
+        "pred_ensemble": 224.9,
+        "pred_gbr": 225.9,
+        "pred_rf": 224.5,
+        "pred_ridge": 224.2,
+        "pred_crr": 220.0
+      },
+      {
+        "over": 18,
+        "score": 203,
+        "wickets": 3,
+        "pred_ensemble": 228.2,
+        "pred_gbr": 229.4,
+        "pred_rf": 227.7,
+        "pred_ridge": 227.4,
+        "pred_crr": 225.6
+      },
+      {
+        "over": 19,
+        "score": 213,
+        "wickets": 4,
+        "pred_ensemble": 224.2,
+        "pred_gbr": 226.8,
+        "pred_rf": 225.5,
+        "pred_ridge": 220.1,
+        "pred_crr": 224.2
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+# Core ML pipeline, dataset generator, and REST API server use ONLY the
+# Python standard library (zero external dependencies required on Python 3.10-3.14+).
+#
+# Optional packages if you later want to experiment with external libraries:
+# numpy>=2.0
+# pandas>=2.2
+# scikit-learn>=1.5
+# xgboost>=2.1

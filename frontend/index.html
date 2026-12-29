@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T20 Score Projection Studio · ML Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="8" fill="url(#pitchGrad)" />
+            <path d="M8 21L13.5 9L20 14.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="20" cy="8.5" r="3" fill="#f59e0b" />
+            <defs>
+              <linearGradient id="pitchGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#059669" />
+                <stop offset="1" stop-color="#0f766e" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">T20 Score Projection Studio</h1>
+          <p class="brand-sub">Pure-Python ML Ensemble · Ridge · Random Forest · Gradient Boosting</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Workspace views">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="predictor" id="tab-predictor">
+          Live Predictor
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="models" id="tab-models">
+          Model Evaluation
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="explorer" id="tab-explorer">
+          Match Replay
+        </button>
+      </nav>
+
+      <div class="status-pill" id="api-status" title="Backend ML engine status">
+        <span class="status-dot"></span>
+        <span id="api-status-text">Model Ready</span>
+      </div>
+    </header>
+
+    <!-- View 1: Live Score Predictor -->
+    <main class="view active" id="view-predictor" role="tabpanel" aria-labelledby="tab-predictor">
+      <div class="studio-grid">
+        <!-- Left Input Control Panel -->
+        <aside class="panel controls-panel" aria-label="Match state inputs">
+          <div class="panel-header">
+            <h2>Match State</h2>
+            <button type="button" class="btn-ghost" id="btn-reset" title="Reset to sample match state">
+              Reset
+            </button>
+          </div>
+
+          <form id="predict-form" class="controls-form" autocomplete="off">
+            <!-- Innings Switch -->
+            <div class="field-group">
+              <label class="field-label">Innings</label>
+              <div class="segmented" role="radiogroup" aria-label="Innings">
+                <button type="button" class="seg-btn active" data-innings="1" id="btn-inn-1">1st Innings</button>
+                <button type="button" class="seg-btn" data-innings="2" id="btn-inn-2">2nd Chase</button>
+              </div>
+            </div>
+
+            <!-- Target (2nd innings only) -->
+            <div class="field-group hidden" id="target-group">
+              <div class="label-row">
+                <label class="field-label" for="input-target">Target Score</label>
+                <span class="field-hint">To win</span>
+              </div>
+              <input type="number" id="input-target" min="60" max="280" value="182" class="text-input tabular" />
+            </div>
+
+            <!-- Teams -->
+            <div class="two-col">
+              <div class="field-group">
+                <label class="field-label" for="select-batting">Batting</label>
+                <select id="select-batting" class="select-input"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="select-bowling">Bowling</label>
+                <select id="select-bowling" class="select-input"></select>
+              </div>
+            </div>
+
+            <!-- Venue & Pitch -->
+            <div class="field-group">
+              <label class="field-label" for="select-venue">Venue</label>
+              <select id="select-venue" class="select-input"></select>
+            </div>
+
+            <div class="two-col">
+              <div class="field-group">
+                <label class="field-label" for="select-pitch">Pitch Surface</label>
+                <select id="select-pitch" class="select-input"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="toggle-dew">Evening Dew</label>
+                <label class="toggle-switch" for="toggle-dew">
+                  <input type="checkbox" id="toggle-dew" />
+                  <span class="toggle-track"></span>
+                  <span class="toggle-text" id="dew-label">Off</span>
+                </label>
+              </div>
+            </div>
+
+            <hr class="divider" />
+
+            <!-- Score & Overs -->
+            <div class="two-col">
+              <div class="field-group">
+                <label class="field-label" for="input-score">Current Score</label>
+                <input type="number" id="input-score" min="0" max="350" value="98" class="text-input tabular" />
+              </div>
+              <div class="field-group">
+                <div class="label-row">
+                  <label class="field-label" for="input-wickets">Wickets Lost</label>
+                  <span class="field-value tabular" id="wickets-val">3</span>
+                </div>
+                <input type="range" id="input-wickets" min="0" max="9" step="1" value="3" class="range-input danger-range" />
+              </div>
+            </div>
+
+            <!-- Balls Bowled Slider -->
+            <div class="field-group">
+              <div class="label-row">
+                <label class="field-label" for="input-balls">Overs Completed</label>
+                <span class="field-value accent tabular" id="overs-display">11.0 ov (66 balls)</span>
+              </div>
+              <input type="range" id="input-balls" min="0" max="119" step="1" value="66" class="range-input" />
+              <div class="phase-ticks">
+                <span>0</span><span>PP 6</span><span>10</span><span>Mid 15</span><span>20</span>
+              </div>
+            </div>
+
+            <!-- Recent Momentum -->
+            <div class="two-col">
+              <div class="field-group">
+                <label class="field-label" for="input-last30-runs">Last 5 ov Runs</label>
+                <input type="number" id="input-last30-runs" min="0" max="140" value="44" class="text-input tabular" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="input-last30-wkts">Last 5 ov Wkts</label>
+                <input type="number" id="input-last30-wkts" min="0" max="9" value="1" class="text-input tabular" />
+              </div>
+            </div>
+
+            <!-- Active Model Selector -->
+            <div class="field-group">
+              <label class="field-label" for="select-model">Active ML Model</label>
+              <select id="select-model" class="select-input">
+                <option value="ensemble">Weighted Ensemble (Best CV)</option>
+                <option value="gradient_boosting">Gradient Boosting (GBR)</option>
+                <option value="random_forest">Random Forest (RF)</option>
+                <option value="ridge">Ridge Regression</option>
+                <option value="crr_baseline">Current Run Rate Baseline</option>
+              </select>
+            </div>
+
+            <!-- Quick What-If Buttons -->
+            <div class="whatif-bar">
+              <span class="field-label">What-If Simulation</span>
+              <div class="whatif-grid">
+                <button type="button" class="chip-btn" id="btn-sim-wkt">+1 Wicket</button>
+                <button type="button" class="chip-btn" id="btn-sim-over">+1 ov / 9r</button>
+                <button type="button" class="chip-btn accent" id="btn-sim-surge">Surge +18r</button>
+                <button type="button" class="chip-btn save" id="btn-save-scenario">Pin Snapshot</button>
+              </div>
+            </div>
+          </form>
+        </aside>
+
+        <!-- Right Projection Dashboard -->
+        <section class="dashboard-col" aria-live="polite">
+          <!-- Hero Projection Card -->
+          <div class="panel hero-panel">
+            <div class="hero-main">
+              <div class="hero-label-row">
+                <span class="phase-badge" id="badge-phase">Middle Overs</span>
+                <span class="par-badge" id="badge-par">vs Par: +0</span>
+                <span class="model-tag" id="badge-model">Weighted Ensemble</span>
+              </div>
+              <div class="hero-score-row">
+                <div class="hero-number tabular" id="hero-projected">--</div>
+                <div class="hero-meta">
+                  <div class="interval-line">
+                    80% range <strong class="tabular" id="hero-range-80">-- – --</strong>
+                  </div>
+                  <div class="interval-line subtle">
+                    90% range <span class="tabular" id="hero-range-90">-- – --</span> · σ=<span class="tabular" id="hero-std">--</span>
+                  </div>
+                  <div class="interval-line subtle" id="hero-subline">
+                    +0 runs needed in remaining balls
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chase Win Probability (visible in 2nd innings) -->
+            <div class="winprob-card hidden" id="winprob-card">
+              <div class="winprob-top">
+                <span id="winprob-team">Batting Team</span>
+                <strong class="tabular" id="winprob-pct">--%</strong>
+              </div>
+              <div class="winprob-bar-bg">
+                <div class="winprob-bar-fill" id="winprob-bar" style="width: 50%"></div>
+              </div>
+              <div class="winprob-sub" id="winprob-sub">Win probability vs target</div>
+            </div>
+
+            <!-- Key KPI Strip -->
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="kpi-label">Current RR</span>
+                <span class="kpi-value tabular" id="kpi-crr">--</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Proj. Rem. RR</span>
+                <span class="kpi-value tabular" id="kpi-prr">--</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label" id="kpi-slot3-label">Death Overs (16-20)</span>
+                <span class="kpi-value tabular" id="kpi-slot3-val">--</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Resources Left</span>
+                <span class="kpi-value tabular" id="kpi-res">--%</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Next Wicket Cost</span>
+                <span class="kpi-value warn tabular" id="kpi-wkt-impact">--</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trajectory Chart Panel -->
+          <div class="panel chart-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Over-by-Over Score Trajectory</h2>
+                <p class="panel-sub">Projected curve with 80% confidence band, wicket-collapse scenario, and venue par</p>
+              </div>
+              <div class="chart-legend">
+                <span class="leg"><i class="swatch actual"></i>Current</span>
+                <span class="leg"><i class="swatch proj"></i>Projected</span>
+                <span class="leg"><i class="swatch band"></i>80% Band</span>
+                <span class="leg"><i class="swatch par"></i>Venue Par</span>
+                <span class="leg"><i class="swatch bear"></i>+2 Wkts</span>
+              </div>
+            </div>
+            <div class="svg-chart-wrap" id="trajectory-chart"></div>
+          </div>
+
+          <!-- Bottom Row: Model Comparison + Pinned Scenarios -->
+          <div class="bottom-grid">
+            <div class="panel">
+              <div class="panel-header">
+                <h2>All Models Comparison</h2>
+                <span class="panel-sub">Same match state</span>
+              </div>
+              <div class="model-bars" id="model-comparison-bars"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <h2>Pinned Scenarios</h2>
+                <button type="button" class="btn-ghost" id="btn-clear-scenarios">Clear</button>
+              </div>
+              <div id="scenarios-list" class="scenarios-empty">
+                Pin snapshots while tweaking overs, wickets, or pitch conditions to compare projections side by side.
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- View 2: Model Evaluation -->
+    <main class="view" id="view-models" role="tabpanel" aria-labelledby="tab-models">
+      <div class="eval-header panel">
+        <div>
+          <h2>Held-Out Test Evaluation</h2>
+          <p class="panel-sub">
+            Zero-leakage group split by <code>match_id</code>. Every model predicts <code>remaining_runs</code>, converted to final 20-over totals.
+          </p>
+        </div>
+        <div class="dataset-badges" id="dataset-badges"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Model Accuracy Leaderboard</h2>
+          <span class="panel-sub" id="training-meta">Loaded from models/metrics.json</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="metrics-table">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>MAE (runs)</th>
+                <th>RMSE (runs)</th>
+                <th>R² Score</th>
+                <th>Within ±10r</th>
+                <th>Within ±15r</th>
+                <th>Bias</th>
+                <th>Ensemble Weight</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="eval-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>MAE by Match Phase</h2>
+              <p class="panel-sub">Lower is better — error narrows sharply as balls remaining decrease</p>
+            </div>
+          </div>
+          <div class="svg-chart-wrap compact" id="phase-chart"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Predicted vs Actual (Test Set)</h2>
+              <p class="panel-sub">Sample of held-out snapshots across all 3 phases</p>
+            </div>
+          </div>
+          <div class="svg-chart-wrap compact" id="scatter-chart"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Top Feature Importances</h2>
+              <p class="panel-sub">Blended gain importance from GBR (55%) &amp; Random Forest (45%)</p>
+            </div>
+          </div>
+          <div class="importance-list" id="importance-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Gradient Boosting Convergence</h2>
+              <p class="panel-sub">Training RMSE across sequential residual trees</p>
+            </div>
+          </div>
+          <div class="svg-chart-wrap compact" id="gbr-curve-chart"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- View 3: Match Replay Explorer -->
+    <main class="view" id="view-explorer" role="tabpanel" aria-labelledby="tab-explorer">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Out-of-Sample Match Replay</h2>
+            <p class="panel-sub">Watch how the ML ensemble's projection evolves over-by-over on held-out test innings and converges to the actual final score</p>
+          </div>
+          <div class="replay-controls">
+            <label for="select-sample-match" class="sr-only">Choose sample match</label>
+            <select id="select-sample-match" class="select-input"></select>
+          </div>
+        </div>
+        <div class="replay-summary" id="replay-summary"></div>
+        <div class="svg-chart-wrap" id="replay-chart"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Over-by-Over Predictions Table</h2>
+          <span class="panel-sub">Held-out test innings (never seen during training)</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="replay-table">
+            <thead>
+              <tr>
+                <th>Over</th>
+                <th>Score / Wkts</th>
+                <th>Ensemble</th>
+                <th>GBR</th>
+                <th>Random Forest</th>
+                <th>Ridge</th>
+                <th>CRR Baseline</th>
+                <th>Ensemble Error</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Dataset: Reproducible physics-calibrated T20 simulator (<code>data/generate_dataset.py</code>) · Ready for Cricsheet CSV drop-in</span>
+      <span>REST API: <code>/api/predict</code> · <code>/api/metrics</code> · <code>/api/sample-matches</code></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

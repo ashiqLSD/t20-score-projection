@@ -1,0 +1,1594 @@
+{
+  "trained_at": "2026-12-29 21:22:15",
+  "training_seconds": 26.72,
+  "dataset": {
+    "total_matches": 360,
+    "train_matches": 288,
+    "test_matches": 72,
+    "total_snapshots": 13121,
+    "train_snapshots": 10516,
+    "test_snapshots": 2605,
+    "avg_final_score": 181.3,
+    "min_final_score": 64,
+    "max_final_score": 281,
+    "num_features": 25
+  },
+  "ensemble_weights": {
+    "ridge": 0.3259,
+    "random_forest": 0.3426,
+    "gradient_boosting": 0.3315
+  },
+  "models": {
+    "ensemble": {
+      "label": "Weighted Ensemble",
+      "mae": 14.45,
+      "rmse": 19.83,
+      "r2": 0.7314,
+      "within_10": 49.1,
+      "within_15": 64.0,
+      "bias": 1.09
+    },
+    "gradient_boosting": {
+      "label": "Gradient Boosting",
+      "mae": 14.67,
+      "rmse": 20.08,
+      "r2": 0.7246,
+      "within_10": 48.4,
+      "within_15": 63.1,
+      "bias": 0.9
+    },
+    "random_forest": {
+      "label": "Random Forest",
+      "mae": 14.44,
+      "rmse": 19.75,
+      "r2": 0.7336,
+      "within_10": 48.9,
+      "within_15": 63.4,
+      "bias": 1.08
+    },
+    "ridge": {
+      "label": "Ridge Regression",
+      "mae": 14.87,
+      "rmse": 20.25,
+      "r2": 0.7201,
+      "within_10": 47.3,
+      "within_15": 62.8,
+      "bias": 1.28
+    },
+    "crr_baseline": {
+      "label": "CRR Baseline",
+      "mae": 26.59,
+      "rmse": 41.37,
+      "r2": -0.1684,
+      "within_10": 37.4,
+      "within_15": 49.2,
+      "bias": 4.05
+    }
+  },
+  "phase_breakdown": {
+    "crr_baseline": {
+      "Powerplay": {
+        "mae": 48.56,
+        "rmse": 64.86,
+        "r2": -1.807,
+        "within_10": 16.0,
+        "within_15": 24.1,
+        "bias": 13.21
+      },
+      "Middle": {
+        "mae": 18.74,
+        "rmse": 24.78,
+        "r2": 0.5951,
+        "within_10": 38.9,
+        "within_15": 51.5,
+        "bias": 0.12
+      },
+      "Death": {
+        "mae": 7.64,
+        "rmse": 10.03,
+        "r2": 0.9204,
+        "within_10": 72.0,
+        "within_15": 88.5,
+        "bias": -2.11
+      }
+    },
+    "ridge": {
+      "Powerplay": {
+        "mae": 20.61,
+        "rmse": 26.89,
+        "r2": 0.5176,
+        "within_10": 33.9,
+        "within_15": 47.6,
+        "bias": 1.18
+      },
+      "Middle": {
+        "mae": 13.72,
+        "rmse": 17.84,
+        "r2": 0.7901,
+        "within_10": 47.5,
+        "within_15": 63.2,
+        "bias": 1.3
+      },
+      "Death": {
+        "mae": 7.55,
+        "rmse": 9.3,
+        "r2": 0.9315,
+        "within_10": 70.9,
+        "within_15": 89.5,
+        "bias": 1.43
+      }
+    },
+    "random_forest": {
+      "Powerplay": {
+        "mae": 20.37,
+        "rmse": 26.46,
+        "r2": 0.5327,
+        "within_10": 33.8,
+        "within_15": 46.3,
+        "bias": 1.2
+      },
+      "Middle": {
+        "mae": 13.39,
+        "rmse": 17.35,
+        "r2": 0.8014,
+        "within_10": 48.0,
+        "within_15": 63.8,
+        "bias": 1.16
+      },
+      "Death": {
+        "mae": 6.48,
+        "rmse": 8.05,
+        "r2": 0.9488,
+        "within_10": 78.9,
+        "within_15": 93.3,
+        "bias": 0.66
+      }
+    },
+    "gradient_boosting": {
+      "Powerplay": {
+        "mae": 20.92,
+        "rmse": 27.08,
+        "r2": 0.5105,
+        "within_10": 31.8,
+        "within_15": 44.9,
+        "bias": 0.77
+      },
+      "Middle": {
+        "mae": 13.48,
+        "rmse": 17.48,
+        "r2": 0.7985,
+        "within_10": 47.8,
+        "within_15": 63.9,
+        "bias": 0.83
+      },
+      "Death": {
+        "mae": 6.53,
+        "rmse": 8.09,
+        "r2": 0.9482,
+        "within_10": 79.9,
+        "within_15": 93.7,
+        "bias": 1.32
+      }
+    },
+    "ensemble": {
+      "Powerplay": {
+        "mae": 20.43,
+        "rmse": 26.6,
+        "r2": 0.5278,
+        "within_10": 33.7,
+        "within_15": 47.1,
+        "bias": 1.05
+      },
+      "Middle": {
+        "mae": 13.37,
+        "rmse": 17.39,
+        "r2": 0.8006,
+        "within_10": 48.4,
+        "within_15": 64.2,
+        "bias": 1.1
+      },
+      "Death": {
+        "mae": 6.51,
+        "rmse": 8.09,
+        "r2": 0.9481,
+        "within_10": 79.1,
+        "within_15": 93.7,
+        "bias": 1.13
+      }
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "weighted_remaining_capacity",
+      "importance": 61.16,
+      "rf": 49.5,
+      "gbr": 70.7
+    },
+    {
+      "feature": "resource_remaining",
+      "importance": 25.46,
+      "rf": 26.35,
+      "gbr": 24.73
+    },
+    {
+      "feature": "balls_bowled",
+      "importance": 4.31,
+      "rf": 9.19,
+      "gbr": 0.31
+    },
+    {
+      "feature": "balls_remaining",
+      "importance": 3.6,
+      "rf": 6.9,
+      "gbr": 0.9
+    },
+    {
+      "feature": "crr_projection_remaining",
+      "importance": 2.97,
+      "rf": 5.84,
+      "gbr": 0.63
+    },
+    {
+      "feature": "venue_par",
+      "importance": 0.44,
+      "rf": 0.43,
+      "gbr": 0.44
+    },
+    {
+      "feature": "matchup_edge",
+      "importance": 0.42,
+      "rf": 0.27,
+      "gbr": 0.55
+    },
+    {
+      "feature": "batting_strength",
+      "importance": 0.3,
+      "rf": 0.22,
+      "gbr": 0.37
+    },
+    {
+      "feature": "bowling_strength",
+      "importance": 0.29,
+      "rf": 0.18,
+      "gbr": 0.38
+    },
+    {
+      "feature": "pitch_score_delta",
+      "importance": 0.19,
+      "rf": 0.21,
+      "gbr": 0.18
+    },
+    {
+      "feature": "current_score",
+      "importance": 0.14,
+      "rf": 0.16,
+      "gbr": 0.13
+    },
+    {
+      "feature": "current_run_rate",
+      "importance": 0.14,
+      "rf": 0.16,
+      "gbr": 0.11
+    },
+    {
+      "feature": "pitch_wicket_mult",
+      "importance": 0.14,
+      "rf": 0.12,
+      "gbr": 0.15
+    },
+    {
+      "feature": "required_run_rate_gap",
+      "importance": 0.1,
+      "rf": 0.06,
+      "gbr": 0.12
+    }
+  ],
+  "gbr_training_curve": [
+    46.128,
+    40.151,
+    35.269,
+    31.373,
+    28.254,
+    25.799,
+    23.892,
+    22.492,
+    21.356,
+    20.52,
+    19.907,
+    19.435,
+    19.103,
+    18.831,
+    18.628,
+    18.463,
+    18.339,
+    18.243,
+    18.145,
+    18.064,
+    17.991,
+    17.944,
+    17.908,
+    17.845,
+    17.796,
+    17.695,
+    17.604,
+    17.57,
+    17.514,
+    17.435,
+    17.38,
+    17.319
+  ],
+  "scatter_points": [
+    {
+      "actual": 157.0,
+      "predicted": 166.5,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 204.0,
+      "predicted": 162.6,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 190.0,
+      "predicted": 189.6,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 186.0,
+      "predicted": 140.8,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 219.0,
+      "predicted": 213.3,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 159.0,
+      "predicted": 159.0,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 197.0,
+      "predicted": 196.3,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 162.0,
+      "predicted": 178.1,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 217.0,
+      "predicted": 220.2,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 190.0,
+      "predicted": 207.9,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 181.0,
+      "predicted": 174.5,
+      "over": 11.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 145.0,
+      "predicted": 149.8,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 162.0,
+      "predicted": 210.8,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 144.0,
+      "predicted": 143.4,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 221.0,
+      "predicted": 202.6,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 228.0,
+      "predicted": 206.9,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 201.0,
+      "predicted": 211.3,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 128.0,
+      "predicted": 133.8,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 187.0,
+      "predicted": 185.3,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 3
+    },
+    {
+      "actual": 166.0,
+      "predicted": 183.9,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 147.0,
+      "predicted": 176.7,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 236.0,
+      "predicted": 224.9,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 147.0,
+      "predicted": 157.2,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 5
+    },
+    {
+      "actual": 128.0,
+      "predicted": 139.3,
+      "over": 11.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 214.0,
+      "predicted": 180.3,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 181.0,
+      "predicted": 167.4,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 209.0,
+      "predicted": 192.1,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 7
+    },
+    {
+      "actual": 209.0,
+      "predicted": 215.6,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 232.0,
+      "predicted": 190.7,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 168.0,
+      "predicted": 179.5,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 183.0,
+      "predicted": 175.4,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 135.0,
+      "predicted": 122.2,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 219.0,
+      "predicted": 209.5,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 185.0,
+      "predicted": 188.5,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 2
+    },
+    {
+      "actual": 168.0,
+      "predicted": 168.1,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 128.0,
+      "predicted": 149.7,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 151.0,
+      "predicted": 172.9,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 144.0,
+      "predicted": 144.6,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 203.0,
+      "predicted": 202.5,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 3
+    },
+    {
+      "actual": 188.0,
+      "predicted": 164.4,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 184.0,
+      "predicted": 180.6,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 5
+    },
+    {
+      "actual": 206.0,
+      "predicted": 213.0,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 232.0,
+      "predicted": 195.4,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 213.0,
+      "predicted": 185.2,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 209.0,
+      "predicted": 223.4,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 257.0,
+      "predicted": 246.0,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 178.0,
+      "predicted": 195.9,
+      "over": 11.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 145.0,
+      "predicted": 203.4,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 162.0,
+      "predicted": 161.2,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 9
+    },
+    {
+      "actual": 236.0,
+      "predicted": 236.9,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 238.0,
+      "predicted": 189.5,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 110.0,
+      "predicted": 141.4,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 157.0,
+      "predicted": 164.1,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 173.0,
+      "predicted": 181.4,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 186.0,
+      "predicted": 149.5,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 220.0,
+      "predicted": 214.2,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 187.0,
+      "predicted": 198.9,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 3
+    },
+    {
+      "actual": 171.0,
+      "predicted": 157.7,
+      "over": 11.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 156.0,
+      "predicted": 152.7,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 6
+    },
+    {
+      "actual": 240.0,
+      "predicted": 246.4,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 128.0,
+      "predicted": 148.8,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 221.0,
+      "predicted": 197.6,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 198.0,
+      "predicted": 185.4,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 183.0,
+      "predicted": 173.6,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 156.0,
+      "predicted": 158.7,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 147.0,
+      "predicted": 185.6,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 187.0,
+      "predicted": 172.6,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 151.0,
+      "predicted": 169.9,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 179.0,
+      "predicted": 179.5,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 193.0,
+      "predicted": 181.6,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 210.0,
+      "predicted": 217.0,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 2
+    },
+    {
+      "actual": 160.0,
+      "predicted": 148.7,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 221.0,
+      "predicted": 205.4,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 252.0,
+      "predicted": 226.8,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 178.0,
+      "predicted": 202.6,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 182.0,
+      "predicted": 197.3,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 183.0,
+      "predicted": 178.5,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 240.0,
+      "predicted": 230.6,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 171.0,
+      "predicted": 153.4,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 110.0,
+      "predicted": 140.6,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 252.0,
+      "predicted": 260.4,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 2
+    },
+    {
+      "actual": 179.0,
+      "predicted": 157.5,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 164.0,
+      "predicted": 182.1,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 249.0,
+      "predicted": 234.7,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 5
+    },
+    {
+      "actual": 217.0,
+      "predicted": 226.0,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 234.0,
+      "predicted": 244.5,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 209.0,
+      "predicted": 219.9,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 195.0,
+      "predicted": 204.3,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 5
+    },
+    {
+      "actual": 197.0,
+      "predicted": 206.0,
+      "over": 11.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 186.0,
+      "predicted": 194.5,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 147.0,
+      "predicted": 158.8,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 141.0,
+      "predicted": 154.6,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 8
+    },
+    {
+      "actual": 182.0,
+      "predicted": 170.5,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 156.0,
+      "predicted": 154.0,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 160.0,
+      "predicted": 156.5,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 204.0,
+      "predicted": 203.5,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 173.0,
+      "predicted": 174.4,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 7
+    },
+    {
+      "actual": 228.0,
+      "predicted": 194.9,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 166.0,
+      "predicted": 161.5,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 207.0,
+      "predicted": 204.1,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 207.0,
+      "predicted": 209.4,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 182.0,
+      "predicted": 179.9,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 145.0,
+      "predicted": 207.7,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 192.0,
+      "predicted": 194.5,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 6
+    },
+    {
+      "actual": 128.0,
+      "predicted": 128.3,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 198.0,
+      "predicted": 196.0,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 144.0,
+      "predicted": 138.3,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 195.0,
+      "predicted": 176.7,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 198.0,
+      "predicted": 201.5,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 229.0,
+      "predicted": 205.6,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 122.0,
+      "predicted": 149.6,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 219.0,
+      "predicted": 208.3,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 168.0,
+      "predicted": 187.2,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 232.0,
+      "predicted": 232.3,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 2
+    },
+    {
+      "actual": 128.0,
+      "predicted": 134.0,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 6
+    },
+    {
+      "actual": 156.0,
+      "predicted": 172.8,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 187.0,
+      "predicted": 167.7,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 181.0,
+      "predicted": 162.9,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 7
+    },
+    {
+      "actual": 238.0,
+      "predicted": 192.1,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 198.0,
+      "predicted": 205.4,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 3
+    },
+    {
+      "actual": 195.0,
+      "predicted": 189.6,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 113.0,
+      "predicted": 176.4,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 3
+    },
+    {
+      "actual": 113.0,
+      "predicted": 138.1,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 6
+    },
+    {
+      "actual": 141.0,
+      "predicted": 146.9,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 9
+    },
+    {
+      "actual": 188.0,
+      "predicted": 163.9,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 167.0,
+      "predicted": 173.8,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 234.0,
+      "predicted": 222.5,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 187.0,
+      "predicted": 188.6,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 130.0,
+      "predicted": 122.6,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 6
+    },
+    {
+      "actual": 95.0,
+      "predicted": 101.5,
+      "over": 19.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 209.0,
+      "predicted": 208.9,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 5
+    },
+    {
+      "actual": 259.0,
+      "predicted": 197.5,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 214.0,
+      "predicted": 177.2,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 204.0,
+      "predicted": 179.5,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 207.0,
+      "predicted": 214.0,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 212.0,
+      "predicted": 172.9,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 236.0,
+      "predicted": 233.5,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 167.0,
+      "predicted": 141.6,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 95.0,
+      "predicted": 122.3,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 157.0,
+      "predicted": 169.8,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 185.0,
+      "predicted": 184.8,
+      "over": 12.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 181.0,
+      "predicted": 171.8,
+      "over": 10.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 147.0,
+      "predicted": 155.9,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 3
+    },
+    {
+      "actual": 209.0,
+      "predicted": 223.9,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 194.0,
+      "predicted": 180.6,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 5
+    },
+    {
+      "actual": 192.0,
+      "predicted": 165.7,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 2
+    },
+    {
+      "actual": 154.0,
+      "predicted": 172.2,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 5
+    },
+    {
+      "actual": 154.0,
+      "predicted": 189.8,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 183.0,
+      "predicted": 174.6,
+      "over": 15.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 162.0,
+      "predicted": 172.0,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 7
+    },
+    {
+      "actual": 187.0,
+      "predicted": 191.7,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 5
+    },
+    {
+      "actual": 164.0,
+      "predicted": 148.3,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 7
+    },
+    {
+      "actual": 187.0,
+      "predicted": 186.0,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 215.0,
+      "predicted": 214.7,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 164.0,
+      "predicted": 158.2,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 8
+    },
+    {
+      "actual": 202.0,
+      "predicted": 198.2,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 157.0,
+      "predicted": 175.2,
+      "over": 17.0,
+      "phase": "Death",
+      "wickets": 3
+    },
+    {
+      "actual": 147.0,
+      "predicted": 153.4,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 4
+    },
+    {
+      "actual": 197.0,
+      "predicted": 198.9,
+      "over": 18.0,
+      "phase": "Death",
+      "wickets": 2
+    },
+    {
+      "actual": 165.0,
+      "predicted": 168.1,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 151.0,
+      "predicted": 153.9,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 4
+    },
+    {
+      "actual": 207.0,
+      "predicted": 205.0,
+      "over": 7.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 168.0,
+      "predicted": 190.2,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 95.0,
+      "predicted": 190.4,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 234.0,
+      "predicted": 210.6,
+      "over": 5.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 186.0,
+      "predicted": 194.5,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 246.0,
+      "predicted": 221.5,
+      "over": 13.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 187.0,
+      "predicted": 163.9,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 185.0,
+      "predicted": 183.9,
+      "over": 2.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 185.0,
+      "predicted": 173.7,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 201.0,
+      "predicted": 206.2,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 2
+    },
+    {
+      "actual": 181.0,
+      "predicted": 180.7,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 128.0,
+      "predicted": 142.3,
+      "over": 16.0,
+      "phase": "Death",
+      "wickets": 1
+    },
+    {
+      "actual": 168.0,
+      "predicted": 186.3,
+      "over": 3.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 262.0,
+      "predicted": 260.1,
+      "over": 9.0,
+      "phase": "Middle",
+      "wickets": 0
+    },
+    {
+      "actual": 143.0,
+      "predicted": 159.5,
+      "over": 8.0,
+      "phase": "Middle",
+      "wickets": 1
+    },
+    {
+      "actual": 130.0,
+      "predicted": 160.1,
+      "over": 1.0,
+      "phase": "Powerplay",
+      "wickets": 0
+    },
+    {
+      "actual": 163.0,
+      "predicted": 182.1,
+      "over": 6.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 215.0,
+      "predicted": 212.3,
+      "over": 4.0,
+      "phase": "Powerplay",
+      "wickets": 1
+    },
+    {
+      "actual": 171.0,
+      "predicted": 167.2,
+      "over": 14.0,
+      "phase": "Middle",
+      "wickets": 2
+    }
+  ],
+  "residual_std_by_over": {
+    "0": 29.64,
+    "2": 27.17,
+    "4": 25.72,
+    "6": 22.75,
+    "8": 19.9,
+    "10": 17.52,
+    "12": 15.4,
+    "14": 13.41,
+    "16": 9.56,
+    "18": 5.95
+  }
+}

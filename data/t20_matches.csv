@@ -1,0 +1,361 @@
+match_id,team_bat_first,team_bat_second,venue,pitch_type,dew,venue_par,innings_1_score,innings_1_wickets,innings_1_balls,innings_2_score,innings_2_wickets,innings_2_balls,winner
+1,Ireland,Australia,"Wankhede Stadium, Mumbai",Seaming,1,182,190,7,120,196,1,105,Australia
+2,Afghanistan,New Zealand,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,207,4,120,208,2,106,New Zealand
+3,Bangladesh,Pakistan,"Eden Gardens, Kolkata",Spin Friendly,0,176,112,9,120,118,5,95,Pakistan
+4,West Indies,Netherlands,Dubai International Stadium,Balanced,1,160,199,3,120,189,8,120,West Indies
+5,South Africa,Ireland,"Sher-e-Bangla Stadium, Mirpur",Balanced,0,150,206,4,120,157,5,120,South Africa
+6,Netherlands,South Africa,"SCG, Sydney",Balanced,0,170,184,4,120,186,3,109,South Africa
+7,Australia,Netherlands,"R. Premadasa Stadium, Colombo",Seaming,1,156,207,3,120,138,7,120,Australia
+8,Bangladesh,Netherlands,"Lord's, London",Seaming,1,164,157,6,120,158,6,110,Netherlands
+9,Sri Lanka,Netherlands,"Eden Gardens, Kolkata",Spin Friendly,1,176,219,2,120,165,6,120,Sri Lanka
+10,Pakistan,Afghanistan,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,203,6,120,209,4,111,Afghanistan
+11,England,India,"Wankhede Stadium, Mumbai",Slow / Two-Paced,1,182,97,10,97,98,1,72,India
+12,India,England,"Lord's, London",Balanced,0,164,163,3,120,169,5,112,England
+13,Australia,India,"Eden Gardens, Kolkata",Batting Friendly,1,176,228,4,120,223,3,120,Australia
+14,Ireland,West Indies,"Eden Gardens, Kolkata",Balanced,1,176,217,7,120,219,5,117,West Indies
+15,Australia,Afghanistan,"R. Premadasa Stadium, Colombo",Slow / Two-Paced,0,156,134,5,120,127,10,114,Australia
+16,Netherlands,South Africa,"MCG, Melbourne",Seaming,0,166,123,9,120,126,4,97,South Africa
+17,Australia,Pakistan,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,224,3,120,163,6,120,Australia
+18,Afghanistan,South Africa,Dubai International Stadium,Batting Friendly,1,160,195,4,120,196,1,111,South Africa
+19,Sri Lanka,South Africa,Dubai International Stadium,Balanced,0,160,126,7,120,129,3,109,South Africa
+20,England,Australia,"Kensington Oval, Barbados",Seaming,0,168,220,5,120,113,10,99,England
+21,New Zealand,Ireland,"Eden Gardens, Kolkata",Seaming,0,176,214,5,120,146,10,116,New Zealand
+22,West Indies,Bangladesh,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,132,7,120,134,2,99,Bangladesh
+23,Netherlands,South Africa,"Kensington Oval, Barbados",Seaming,0,168,160,9,120,161,5,111,South Africa
+24,New Zealand,Bangladesh,"Kensington Oval, Barbados",Balanced,0,168,191,3,120,159,5,120,New Zealand
+25,India,West Indies,"R. Premadasa Stadium, Colombo",Seaming,0,156,212,4,120,179,4,120,India
+26,Bangladesh,Netherlands,"Kensington Oval, Barbados",Balanced,0,168,157,1,120,157,5,120,Tie
+27,England,Pakistan,"Lord's, London",Balanced,0,164,111,10,108,115,4,63,Pakistan
+28,Ireland,Pakistan,"R. Premadasa Stadium, Colombo",Balanced,1,156,184,8,120,150,7,120,Ireland
+29,Pakistan,Australia,Dubai International Stadium,Balanced,1,160,167,8,120,168,0,94,Australia
+30,Pakistan,Bangladesh,"Kensington Oval, Barbados",Seaming,0,168,197,2,120,129,9,120,Pakistan
+31,Pakistan,England,"Wankhede Stadium, Mumbai",Balanced,1,182,190,4,120,164,8,120,Pakistan
+32,Netherlands,Australia,"Eden Gardens, Kolkata",Spin Friendly,0,176,187,8,120,193,3,103,Australia
+33,Pakistan,South Africa,"Lord's, London",Batting Friendly,0,164,214,3,120,188,9,120,Pakistan
+34,Bangladesh,South Africa,"Lord's, London",Batting Friendly,0,164,199,4,120,204,5,114,South Africa
+35,India,New Zealand,"SCG, Sydney",Batting Friendly,1,170,240,5,120,221,4,120,India
+36,England,Pakistan,"Wankhede Stadium, Mumbai",Slow / Two-Paced,0,182,159,8,120,161,3,101,Pakistan
+37,Netherlands,New Zealand,"Kensington Oval, Barbados",Seaming,1,168,164,1,120,166,2,104,New Zealand
+38,India,South Africa,"Kensington Oval, Barbados",Slow / Two-Paced,1,168,130,7,120,132,4,98,South Africa
+39,Australia,India,"SCG, Sydney",Balanced,0,170,215,3,120,192,8,120,Australia
+40,England,Netherlands,"M. Chinnaswamy Stadium, Bengaluru",Spin Friendly,1,191,224,2,120,186,5,120,England
+41,West Indies,Ireland,"Eden Gardens, Kolkata",Balanced,1,176,242,3,120,182,7,120,West Indies
+42,South Africa,Bangladesh,"MCG, Melbourne",Spin Friendly,0,166,126,6,120,121,7,120,South Africa
+43,Pakistan,Netherlands,"Kensington Oval, Barbados",Spin Friendly,0,168,172,4,120,123,9,120,Pakistan
+44,New Zealand,Ireland,Dubai International Stadium,Balanced,0,160,181,4,120,177,3,120,New Zealand
+45,Netherlands,Pakistan,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,0,191,161,5,120,162,3,85,Pakistan
+46,New Zealand,Afghanistan,"SCG, Sydney",Seaming,0,170,143,10,116,145,0,91,Afghanistan
+47,Afghanistan,South Africa,"MCG, Melbourne",Balanced,0,166,166,6,120,170,4,107,South Africa
+48,West Indies,Pakistan,Dubai International Stadium,Spin Friendly,1,160,262,6,120,202,5,120,West Indies
+49,West Indies,Afghanistan,"Kensington Oval, Barbados",Spin Friendly,0,168,127,5,120,131,3,86,Afghanistan
+50,Ireland,England,"Wankhede Stadium, Mumbai",Spin Friendly,0,182,171,5,120,171,7,120,Tie
+51,Ireland,Bangladesh,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,197,2,120,201,4,113,Bangladesh
+52,Netherlands,Ireland,"Kensington Oval, Barbados",Spin Friendly,1,168,173,4,120,141,7,120,Netherlands
+53,India,New Zealand,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,206,3,120,130,10,105,India
+54,New Zealand,India,"M. Chinnaswamy Stadium, Bengaluru",Seaming,0,191,228,3,120,183,9,120,New Zealand
+55,New Zealand,England,"Lord's, London",Seaming,0,164,170,4,120,166,8,120,New Zealand
+56,Pakistan,India,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,236,4,120,216,6,120,Pakistan
+57,India,Pakistan,"M. Chinnaswamy Stadium, Bengaluru",Balanced,0,191,152,8,120,153,2,91,Pakistan
+58,Australia,Afghanistan,"SCG, Sydney",Batting Friendly,0,170,152,7,120,153,0,72,Afghanistan
+59,India,Bangladesh,Dubai International Stadium,Balanced,0,160,222,4,120,144,7,120,India
+60,Ireland,Pakistan,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,108,8,120,109,3,74,Pakistan
+61,Sri Lanka,Australia,"M. Chinnaswamy Stadium, Bengaluru",Balanced,0,191,209,7,120,210,5,101,Australia
+62,Pakistan,New Zealand,"MCG, Melbourne",Balanced,0,166,187,3,120,121,10,111,Pakistan
+63,Afghanistan,India,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,113,7,120,114,2,67,India
+64,Ireland,West Indies,"SCG, Sydney",Slow / Two-Paced,0,170,172,6,120,175,2,100,West Indies
+65,Pakistan,England,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,112,9,120,113,4,105,England
+66,England,Afghanistan,"M. Chinnaswamy Stadium, Bengaluru",Spin Friendly,0,191,213,3,120,182,3,120,England
+67,New Zealand,West Indies,"SCG, Sydney",Balanced,0,170,166,5,120,168,1,109,West Indies
+68,England,Afghanistan,"R. Premadasa Stadium, Colombo",Balanced,1,156,226,4,120,200,4,120,England
+69,Bangladesh,Netherlands,"Lord's, London",Balanced,0,164,198,4,120,194,3,120,Bangladesh
+70,West Indies,Netherlands,"R. Premadasa Stadium, Colombo",Batting Friendly,1,156,205,4,120,156,6,120,West Indies
+71,Sri Lanka,South Africa,"MCG, Melbourne",Batting Friendly,0,166,215,4,120,187,8,120,Sri Lanka
+72,South Africa,England,Dubai International Stadium,Seaming,0,160,133,8,120,137,5,100,England
+73,Afghanistan,India,"Eden Gardens, Kolkata",Balanced,1,176,238,1,120,239,1,116,India
+74,England,Bangladesh,"Kensington Oval, Barbados",Spin Friendly,0,168,209,4,120,178,2,120,England
+75,New Zealand,Netherlands,"SCG, Sydney",Seaming,1,170,160,4,120,128,10,110,New Zealand
+76,Pakistan,West Indies,"R. Premadasa Stadium, Colombo",Balanced,0,156,175,5,120,170,5,120,Pakistan
+77,Netherlands,New Zealand,"M. Chinnaswamy Stadium, Bengaluru",Slow / Two-Paced,1,191,145,8,120,146,3,96,New Zealand
+78,New Zealand,Ireland,"SCG, Sydney",Balanced,1,170,238,3,120,164,10,119,New Zealand
+79,Bangladesh,Australia,"Lord's, London",Balanced,0,164,178,3,120,131,7,120,Bangladesh
+80,Australia,Ireland,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,145,6,120,146,6,116,Ireland
+81,India,West Indies,"SCG, Sydney",Seaming,0,170,176,7,120,95,10,105,India
+82,England,Afghanistan,"Kensington Oval, Barbados",Balanced,1,168,179,9,120,183,0,91,Afghanistan
+83,Netherlands,West Indies,"R. Premadasa Stadium, Colombo",Balanced,0,156,170,3,120,157,5,120,Netherlands
+84,Afghanistan,Netherlands,"MCG, Melbourne",Spin Friendly,0,166,149,4,120,139,4,120,Afghanistan
+85,South Africa,India,"Kensington Oval, Barbados",Seaming,0,168,185,4,120,145,7,120,South Africa
+86,West Indies,Netherlands,Dubai International Stadium,Balanced,1,160,185,1,120,141,10,104,West Indies
+87,England,Bangladesh,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,166,7,120,144,7,120,England
+88,Afghanistan,England,"Kensington Oval, Barbados",Balanced,0,168,127,9,120,128,4,96,England
+89,India,Netherlands,"Eden Gardens, Kolkata",Slow / Two-Paced,1,176,209,3,120,187,8,120,India
+90,Netherlands,West Indies,"Wankhede Stadium, Mumbai",Slow / Two-Paced,1,182,156,7,120,158,0,89,West Indies
+91,Afghanistan,Netherlands,Dubai International Stadium,Balanced,1,160,187,5,120,185,3,120,Afghanistan
+92,Pakistan,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,179,7,120,183,2,112,Afghanistan
+93,India,Bangladesh,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,242,5,120,239,4,120,India
+94,Ireland,Sri Lanka,Dubai International Stadium,Seaming,1,160,201,3,120,133,7,120,Ireland
+95,Australia,West Indies,"Lord's, London",Batting Friendly,0,164,195,8,120,199,4,109,West Indies
+96,Australia,India,"Lord's, London",Slow / Two-Paced,0,164,128,6,120,129,2,87,India
+97,Australia,Sri Lanka,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,179,2,120,128,4,120,Australia
+98,Australia,Netherlands,"SCG, Sydney",Slow / Two-Paced,0,170,238,5,120,114,10,114,Australia
+99,Sri Lanka,West Indies,"Kensington Oval, Barbados",Batting Friendly,0,168,207,3,120,208,3,100,West Indies
+100,Afghanistan,England,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,204,2,120,197,2,120,Afghanistan
+101,South Africa,Bangladesh,"Eden Gardens, Kolkata",Balanced,1,176,168,5,120,168,5,120,Tie
+102,West Indies,Sri Lanka,"Eden Gardens, Kolkata",Batting Friendly,0,176,201,4,120,203,8,120,Sri Lanka
+103,New Zealand,Ireland,"Lord's, London",Spin Friendly,0,164,189,5,120,167,8,120,New Zealand
+104,India,Sri Lanka,"MCG, Melbourne",Batting Friendly,0,166,162,10,116,154,8,120,India
+105,Pakistan,Australia,"Lord's, London",Balanced,1,164,223,4,120,93,10,98,Pakistan
+106,Pakistan,Netherlands,"SCG, Sydney",Balanced,1,170,190,8,120,191,2,108,Netherlands
+107,New Zealand,Afghanistan,"Kensington Oval, Barbados",Batting Friendly,0,168,181,6,120,185,4,115,Afghanistan
+108,Bangladesh,Sri Lanka,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,191,2,120,193,3,114,Sri Lanka
+109,Sri Lanka,India,"Kensington Oval, Barbados",Slow / Two-Paced,0,168,127,6,120,111,10,114,Sri Lanka
+110,Netherlands,South Africa,"SCG, Sydney",Spin Friendly,0,170,73,10,95,74,0,41,South Africa
+111,New Zealand,Ireland,"Lord's, London",Seaming,0,164,141,9,120,145,1,105,Ireland
+112,Netherlands,Sri Lanka,"Lord's, London",Batting Friendly,0,164,152,6,120,156,2,97,Sri Lanka
+113,Netherlands,Bangladesh,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,246,2,120,232,5,120,Netherlands
+114,England,West Indies,Dubai International Stadium,Balanced,0,160,201,4,120,174,3,120,England
+115,Afghanistan,South Africa,"Wankhede Stadium, Mumbai",Balanced,1,182,127,8,120,130,3,72,South Africa
+116,England,Pakistan,"R. Premadasa Stadium, Colombo",Batting Friendly,1,156,204,2,120,207,3,117,Pakistan
+117,Ireland,England,"Lord's, London",Seaming,0,164,120,6,120,122,2,78,England
+118,Afghanistan,England,"R. Premadasa Stadium, Colombo",Slow / Two-Paced,0,156,135,6,120,136,1,92,England
+119,Bangladesh,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Slow / Two-Paced,0,150,142,8,120,131,8,120,Bangladesh
+120,England,Netherlands,"Lord's, London",Seaming,1,164,183,7,120,138,7,120,England
+121,Pakistan,West Indies,Dubai International Stadium,Balanced,1,160,209,8,120,181,7,120,Pakistan
+122,England,Pakistan,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,224,4,120,195,7,120,England
+123,Ireland,India,Dubai International Stadium,Balanced,1,160,143,1,120,147,1,93,India
+124,Sri Lanka,Bangladesh,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,140,5,120,143,6,114,Bangladesh
+125,West Indies,South Africa,"M. Chinnaswamy Stadium, Bengaluru",Seaming,1,191,125,10,116,126,3,61,South Africa
+126,Pakistan,Sri Lanka,"Kensington Oval, Barbados",Seaming,1,168,188,6,120,189,2,98,Sri Lanka
+127,India,South Africa,"Lord's, London",Batting Friendly,1,164,232,1,120,237,2,107,South Africa
+128,Australia,South Africa,"SCG, Sydney",Balanced,0,170,181,3,120,170,3,120,Australia
+129,Sri Lanka,Australia,"Kensington Oval, Barbados",Slow / Two-Paced,0,168,167,2,120,172,6,116,Australia
+130,India,Australia,"SCG, Sydney",Batting Friendly,0,170,273,3,120,225,7,120,India
+131,West Indies,Pakistan,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,211,4,120,212,1,115,Pakistan
+132,West Indies,Sri Lanka,"MCG, Melbourne",Seaming,0,166,176,4,120,157,7,120,West Indies
+133,Bangladesh,New Zealand,"MCG, Melbourne",Balanced,0,166,202,7,120,202,6,120,Tie
+134,Afghanistan,South Africa,"M. Chinnaswamy Stadium, Bengaluru",Slow / Two-Paced,0,191,216,5,120,219,2,104,South Africa
+135,Australia,Bangladesh,"Wankhede Stadium, Mumbai",Seaming,0,182,239,4,120,163,8,120,Australia
+136,Ireland,Pakistan,"MCG, Melbourne",Seaming,0,166,119,10,109,120,4,88,Pakistan
+137,Ireland,New Zealand,"Eden Gardens, Kolkata",Balanced,0,176,192,6,120,178,4,120,Ireland
+138,Afghanistan,Ireland,"Eden Gardens, Kolkata",Batting Friendly,1,176,230,7,120,200,4,120,Afghanistan
+139,Netherlands,England,"Kensington Oval, Barbados",Batting Friendly,0,168,167,2,120,169,2,97,England
+140,Netherlands,England,"MCG, Melbourne",Batting Friendly,0,166,208,8,120,210,6,119,England
+141,New Zealand,Australia,Dubai International Stadium,Balanced,0,160,185,5,120,186,3,111,Australia
+142,Australia,Bangladesh,"SCG, Sydney",Balanced,0,170,236,3,120,211,5,120,Australia
+143,New Zealand,Ireland,"SCG, Sydney",Seaming,0,170,201,6,120,112,10,112,New Zealand
+144,Afghanistan,Australia,"Eden Gardens, Kolkata",Balanced,1,176,210,4,120,196,5,120,Afghanistan
+145,New Zealand,West Indies,"M. Chinnaswamy Stadium, Bengaluru",Seaming,1,191,213,5,120,215,4,115,West Indies
+146,New Zealand,Bangladesh,"SCG, Sydney",Spin Friendly,0,170,186,4,120,93,10,113,New Zealand
+147,India,Netherlands,"Wankhede Stadium, Mumbai",Slow / Two-Paced,1,182,205,8,120,143,10,112,India
+148,Pakistan,Bangladesh,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,176,4,120,171,4,120,Pakistan
+149,Bangladesh,Sri Lanka,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,197,5,120,200,4,107,Sri Lanka
+150,South Africa,England,"Eden Gardens, Kolkata",Spin Friendly,0,176,209,6,120,157,4,120,South Africa
+151,England,Afghanistan,"Eden Gardens, Kolkata",Spin Friendly,1,176,179,4,120,164,6,120,England
+152,Sri Lanka,Pakistan,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,240,3,120,215,5,120,Sri Lanka
+153,South Africa,Sri Lanka,"Eden Gardens, Kolkata",Seaming,1,176,185,7,120,187,0,111,Sri Lanka
+154,Afghanistan,England,"Eden Gardens, Kolkata",Batting Friendly,0,176,233,3,120,234,4,116,England
+155,South Africa,India,"Lord's, London",Slow / Two-Paced,1,164,163,4,120,122,10,106,South Africa
+156,Pakistan,Ireland,"Kensington Oval, Barbados",Seaming,1,168,156,4,120,136,8,120,Pakistan
+157,England,West Indies,"MCG, Melbourne",Balanced,0,166,201,4,120,187,5,120,England
+158,New Zealand,England,"SCG, Sydney",Spin Friendly,0,170,171,5,120,130,9,120,New Zealand
+159,South Africa,Bangladesh,"R. Premadasa Stadium, Colombo",Balanced,0,156,203,3,120,160,6,120,South Africa
+160,Pakistan,West Indies,"Eden Gardens, Kolkata",Balanced,0,176,194,5,120,198,5,118,West Indies
+161,New Zealand,Bangladesh,"R. Premadasa Stadium, Colombo",Batting Friendly,1,156,218,1,120,194,6,120,New Zealand
+162,Afghanistan,Australia,"M. Chinnaswamy Stadium, Bengaluru",Balanced,0,191,183,6,120,185,0,92,Australia
+163,South Africa,West Indies,"MCG, Melbourne",Spin Friendly,0,166,180,6,120,155,10,118,South Africa
+164,Afghanistan,India,"M. Chinnaswamy Stadium, Bengaluru",Balanced,1,191,239,3,120,240,5,116,India
+165,England,Sri Lanka,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,169,5,120,148,6,120,England
+166,Pakistan,Bangladesh,"MCG, Melbourne",Balanced,0,166,259,5,120,198,4,120,Pakistan
+167,Afghanistan,New Zealand,"Kensington Oval, Barbados",Spin Friendly,1,168,155,7,120,161,6,118,New Zealand
+168,Afghanistan,Australia,"Lord's, London",Batting Friendly,0,164,179,5,120,181,6,119,Australia
+169,Australia,Sri Lanka,"SCG, Sydney",Slow / Two-Paced,0,170,184,7,120,140,8,120,Australia
+170,Afghanistan,Sri Lanka,"R. Premadasa Stadium, Colombo",Batting Friendly,1,156,195,7,120,161,5,120,Afghanistan
+171,South Africa,Pakistan,"Kensington Oval, Barbados",Seaming,0,168,149,7,120,143,8,120,South Africa
+172,Pakistan,West Indies,"Eden Gardens, Kolkata",Spin Friendly,1,176,185,2,120,189,5,116,West Indies
+173,India,New Zealand,"Eden Gardens, Kolkata",Balanced,0,176,185,5,120,184,2,120,India
+174,Australia,India,"M. Chinnaswamy Stadium, Bengaluru",Seaming,0,191,179,5,120,159,10,118,Australia
+175,South Africa,Pakistan,"Kensington Oval, Barbados",Seaming,0,168,142,8,120,145,3,94,Pakistan
+176,India,Netherlands,"MCG, Melbourne",Spin Friendly,1,166,160,4,120,161,5,111,Netherlands
+177,Sri Lanka,Ireland,"Lord's, London",Seaming,1,164,180,5,120,159,6,120,Sri Lanka
+178,New Zealand,Netherlands,"Lord's, London",Spin Friendly,0,164,187,6,120,181,3,120,New Zealand
+179,South Africa,Australia,"Lord's, London",Seaming,0,164,71,10,89,74,2,39,Australia
+180,Bangladesh,Sri Lanka,"R. Premadasa Stadium, Colombo",Seaming,0,156,163,6,120,140,6,120,Bangladesh
+181,Netherlands,Bangladesh,"R. Premadasa Stadium, Colombo",Slow / Two-Paced,0,156,134,5,120,137,1,94,Bangladesh
+182,Bangladesh,South Africa,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,180,1,120,164,9,120,Bangladesh
+183,Netherlands,Ireland,"Sher-e-Bangla Stadium, Mirpur",Slow / Two-Paced,0,150,144,3,120,95,4,120,Netherlands
+184,Ireland,Netherlands,Dubai International Stadium,Balanced,0,160,221,3,120,195,5,120,Ireland
+185,Australia,South Africa,"Wankhede Stadium, Mumbai",Seaming,1,182,193,6,120,163,7,120,Australia
+186,South Africa,England,"SCG, Sydney",Balanced,1,170,206,7,120,201,6,120,South Africa
+187,Bangladesh,Afghanistan,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,171,4,120,145,7,120,Bangladesh
+188,South Africa,Bangladesh,"SCG, Sydney",Balanced,1,170,204,3,120,206,2,107,Bangladesh
+189,Bangladesh,New Zealand,Dubai International Stadium,Slow / Two-Paced,1,160,110,8,120,111,4,83,New Zealand
+190,New Zealand,South Africa,"MCG, Melbourne",Spin Friendly,0,166,115,6,120,119,2,81,South Africa
+191,Sri Lanka,England,"Lord's, London",Spin Friendly,0,164,178,4,120,179,6,114,England
+192,Sri Lanka,England,"SCG, Sydney",Balanced,0,170,192,2,120,195,2,110,England
+193,England,New Zealand,"SCG, Sydney",Seaming,0,170,147,8,120,127,9,120,England
+194,Sri Lanka,Bangladesh,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,224,1,120,225,1,115,Bangladesh
+195,West Indies,Sri Lanka,"Kensington Oval, Barbados",Balanced,0,168,174,5,120,170,4,120,West Indies
+196,New Zealand,India,"Kensington Oval, Barbados",Balanced,0,168,142,6,120,143,2,82,India
+197,England,Pakistan,"Wankhede Stadium, Mumbai",Balanced,0,182,204,7,120,181,8,120,England
+198,Afghanistan,West Indies,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,167,9,120,169,2,77,West Indies
+199,South Africa,India,"Kensington Oval, Barbados",Seaming,1,168,134,7,120,136,2,72,India
+200,West Indies,Netherlands,Dubai International Stadium,Balanced,1,160,147,6,120,149,2,91,Netherlands
+201,South Africa,India,"MCG, Melbourne",Spin Friendly,0,166,173,7,120,176,8,115,India
+202,Sri Lanka,Australia,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,189,5,120,191,2,114,Australia
+203,South Africa,New Zealand,"MCG, Melbourne",Slow / Two-Paced,1,166,220,4,120,160,7,120,South Africa
+204,South Africa,Afghanistan,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,239,4,120,187,6,120,South Africa
+205,New Zealand,Netherlands,"Eden Gardens, Kolkata",Balanced,0,176,202,6,120,169,8,120,New Zealand
+206,India,Bangladesh,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,203,3,120,137,6,120,India
+207,South Africa,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Slow / Two-Paced,1,150,123,6,120,127,1,94,Afghanistan
+208,Afghanistan,New Zealand,"R. Premadasa Stadium, Colombo",Balanced,0,156,110,10,119,111,2,83,New Zealand
+209,South Africa,Ireland,Dubai International Stadium,Balanced,1,160,222,3,120,134,10,110,South Africa
+210,West Indies,Bangladesh,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,135,9,120,136,7,116,Bangladesh
+211,Netherlands,Australia,"Eden Gardens, Kolkata",Balanced,1,176,214,3,120,204,2,120,Netherlands
+212,Australia,South Africa,"SCG, Sydney",Batting Friendly,0,170,221,5,120,196,7,120,Australia
+213,New Zealand,West Indies,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,142,4,120,145,2,98,West Indies
+214,Australia,Afghanistan,Dubai International Stadium,Batting Friendly,1,160,173,6,120,175,5,119,Afghanistan
+215,West Indies,Ireland,"Wankhede Stadium, Mumbai",Spin Friendly,0,182,199,4,120,106,10,100,West Indies
+216,Netherlands,West Indies,"R. Premadasa Stadium, Colombo",Batting Friendly,1,156,187,5,120,174,9,120,Netherlands
+217,New Zealand,Bangladesh,"R. Premadasa Stadium, Colombo",Batting Friendly,0,156,211,3,120,117,10,110,New Zealand
+218,Pakistan,Australia,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,194,5,120,195,5,110,Australia
+219,Sri Lanka,New Zealand,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,0,191,227,2,120,215,9,120,Sri Lanka
+220,England,South Africa,"Eden Gardens, Kolkata",Balanced,1,176,172,3,120,175,0,90,South Africa
+221,West Indies,Afghanistan,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,151,6,120,144,7,120,West Indies
+222,England,Ireland,"MCG, Melbourne",Slow / Two-Paced,0,166,180,3,120,125,9,120,England
+223,Bangladesh,Ireland,"M. Chinnaswamy Stadium, Bengaluru",Seaming,0,191,257,5,120,232,2,120,Bangladesh
+224,India,Afghanistan,"Lord's, London",Seaming,0,164,138,9,120,140,6,112,Afghanistan
+225,Pakistan,West Indies,"Kensington Oval, Barbados",Batting Friendly,0,168,220,5,120,195,4,120,Pakistan
+226,Australia,Afghanistan,"R. Premadasa Stadium, Colombo",Seaming,0,156,64,10,93,66,4,61,Afghanistan
+227,Australia,Bangladesh,"MCG, Melbourne",Balanced,0,166,173,6,120,174,5,120,Bangladesh
+228,Bangladesh,Australia,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,128,7,120,130,1,73,Australia
+229,Australia,Netherlands,"MCG, Melbourne",Seaming,1,166,198,3,120,189,6,120,Australia
+230,New Zealand,India,"Kensington Oval, Barbados",Balanced,0,168,140,7,120,145,0,66,India
+231,Netherlands,Afghanistan,"Kensington Oval, Barbados",Balanced,1,168,179,7,120,147,4,120,Netherlands
+232,West Indies,Sri Lanka,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,243,4,120,244,1,113,Sri Lanka
+233,England,Ireland,"Wankhede Stadium, Mumbai",Balanced,0,182,192,6,120,126,9,120,England
+234,England,Ireland,"M. Chinnaswamy Stadium, Bengaluru",Balanced,0,191,234,4,120,145,10,100,England
+235,Pakistan,Ireland,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,194,4,120,132,10,120,Pakistan
+236,Pakistan,New Zealand,Dubai International Stadium,Slow / Two-Paced,0,160,138,7,120,101,8,120,Pakistan
+237,South Africa,Netherlands,"MCG, Melbourne",Balanced,0,166,175,1,120,172,3,120,South Africa
+238,New Zealand,Sri Lanka,"Eden Gardens, Kolkata",Balanced,0,176,219,3,120,214,2,120,New Zealand
+239,New Zealand,West Indies,"MCG, Melbourne",Seaming,1,166,151,6,120,152,2,94,West Indies
+240,Australia,Netherlands,"Lord's, London",Balanced,0,164,189,7,120,193,2,112,Netherlands
+241,Bangladesh,South Africa,"Sher-e-Bangla Stadium, Mirpur",Spin Friendly,0,150,106,9,120,107,0,89,South Africa
+242,England,South Africa,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,267,4,120,268,2,113,South Africa
+243,West Indies,England,"Lord's, London",Seaming,0,164,171,5,120,165,6,120,West Indies
+244,England,Afghanistan,"Eden Gardens, Kolkata",Balanced,1,176,211,5,120,184,10,120,England
+245,Bangladesh,Ireland,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,262,6,120,264,3,118,Ireland
+246,Bangladesh,Ireland,"Lord's, London",Batting Friendly,0,164,175,3,120,164,6,120,Bangladesh
+247,Australia,Ireland,"Wankhede Stadium, Mumbai",Balanced,0,182,219,4,120,174,6,120,Australia
+248,Ireland,India,"MCG, Melbourne",Spin Friendly,0,166,162,5,120,129,6,120,Ireland
+249,New Zealand,Pakistan,"MCG, Melbourne",Spin Friendly,1,166,132,6,120,137,5,95,Pakistan
+250,Netherlands,New Zealand,"Kensington Oval, Barbados",Spin Friendly,0,168,160,6,120,166,3,112,New Zealand
+251,Bangladesh,Ireland,"Lord's, London",Balanced,0,164,183,5,120,163,7,120,Bangladesh
+252,West Indies,Sri Lanka,"Eden Gardens, Kolkata",Spin Friendly,0,176,169,6,120,170,1,111,Sri Lanka
+253,Pakistan,New Zealand,"MCG, Melbourne",Slow / Two-Paced,0,166,145,6,120,127,7,120,Pakistan
+254,India,Australia,"Wankhede Stadium, Mumbai",Balanced,1,182,193,2,120,193,6,120,Tie
+255,Australia,Netherlands,"Kensington Oval, Barbados",Balanced,0,168,159,7,120,140,6,120,Australia
+256,India,England,"SCG, Sydney",Balanced,0,170,211,5,120,212,2,109,England
+257,New Zealand,Sri Lanka,"Lord's, London",Seaming,0,164,132,6,120,124,5,120,New Zealand
+258,New Zealand,South Africa,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,197,5,120,199,4,117,South Africa
+259,West Indies,England,"Wankhede Stadium, Mumbai",Seaming,1,182,241,4,120,195,6,120,West Indies
+260,Australia,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,0,150,210,5,120,185,3,120,Australia
+261,Pakistan,Afghanistan,"MCG, Melbourne",Seaming,0,166,112,10,109,113,5,92,Afghanistan
+262,West Indies,New Zealand,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,194,6,120,196,4,117,New Zealand
+263,Australia,Netherlands,"Eden Gardens, Kolkata",Balanced,1,176,256,2,120,154,10,118,Australia
+264,Sri Lanka,England,"Lord's, London",Seaming,0,164,165,3,120,154,7,120,Sri Lanka
+265,Australia,Afghanistan,"Kensington Oval, Barbados",Batting Friendly,1,168,211,3,120,164,7,120,Australia
+266,Bangladesh,Sri Lanka,"Kensington Oval, Barbados",Seaming,1,168,151,8,120,156,4,96,Sri Lanka
+267,South Africa,India,"Eden Gardens, Kolkata",Balanced,1,176,196,5,120,176,6,120,South Africa
+268,Ireland,Afghanistan,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,206,6,120,209,3,113,Afghanistan
+269,West Indies,Afghanistan,"Lord's, London",Balanced,0,164,156,4,120,102,8,120,West Indies
+270,Australia,Netherlands,"Lord's, London",Spin Friendly,0,164,206,3,120,102,10,103,Australia
+271,South Africa,Australia,"Eden Gardens, Kolkata",Balanced,1,176,177,9,120,179,2,86,Australia
+272,New Zealand,Pakistan,"M. Chinnaswamy Stadium, Bengaluru",Slow / Two-Paced,0,191,167,8,120,170,6,114,Pakistan
+273,Pakistan,England,"Kensington Oval, Barbados",Batting Friendly,0,168,190,3,120,193,4,120,England
+274,England,Afghanistan,"SCG, Sydney",Seaming,0,170,148,7,120,152,6,98,Afghanistan
+275,West Indies,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Seaming,0,150,178,4,120,144,8,120,West Indies
+276,Netherlands,Ireland,"R. Premadasa Stadium, Colombo",Batting Friendly,0,156,225,3,120,176,7,120,Netherlands
+277,Bangladesh,Ireland,"MCG, Melbourne",Balanced,0,166,182,4,120,164,10,110,Bangladesh
+278,Australia,Ireland,"Wankhede Stadium, Mumbai",Balanced,1,182,196,4,120,197,4,116,Ireland
+279,New Zealand,Netherlands,"Wankhede Stadium, Mumbai",Slow / Two-Paced,0,182,200,4,120,148,5,120,New Zealand
+280,West Indies,India,"Kensington Oval, Barbados",Batting Friendly,0,168,212,3,120,215,3,111,India
+281,Pakistan,England,"MCG, Melbourne",Balanced,0,166,175,3,120,176,5,116,England
+282,Afghanistan,West Indies,"Wankhede Stadium, Mumbai",Batting Friendly,0,182,252,2,120,236,5,120,Afghanistan
+283,Australia,India,"MCG, Melbourne",Seaming,0,166,198,7,120,121,10,99,Australia
+284,Netherlands,Bangladesh,"Kensington Oval, Barbados",Seaming,0,168,171,5,120,130,7,120,Netherlands
+285,Sri Lanka,India,Dubai International Stadium,Batting Friendly,1,160,189,5,120,190,4,119,India
+286,Afghanistan,Australia,"R. Premadasa Stadium, Colombo",Slow / Two-Paced,0,156,130,8,120,126,6,120,Afghanistan
+287,Netherlands,England,"MCG, Melbourne",Seaming,0,166,117,7,120,118,2,69,England
+288,New Zealand,West Indies,Dubai International Stadium,Slow / Two-Paced,1,160,148,6,120,136,6,120,New Zealand
+289,South Africa,West Indies,"MCG, Melbourne",Batting Friendly,0,166,230,6,120,211,4,120,South Africa
+290,New Zealand,Pakistan,"Kensington Oval, Barbados",Balanced,1,168,190,6,120,186,3,120,New Zealand
+291,South Africa,West Indies,"Wankhede Stadium, Mumbai",Spin Friendly,1,182,207,5,120,213,3,108,West Indies
+292,Afghanistan,South Africa,"M. Chinnaswamy Stadium, Bengaluru",Seaming,1,191,177,4,120,171,9,120,Afghanistan
+293,Sri Lanka,Ireland,"Lord's, London",Seaming,0,164,154,5,120,157,4,112,Ireland
+294,Netherlands,Australia,"MCG, Melbourne",Spin Friendly,1,166,127,8,120,128,0,65,Australia
+295,England,India,Dubai International Stadium,Batting Friendly,1,160,187,9,120,189,3,105,India
+296,Ireland,Afghanistan,"Lord's, London",Balanced,1,164,175,5,120,176,2,114,Afghanistan
+297,New Zealand,Australia,"SCG, Sydney",Balanced,1,170,169,7,120,170,2,103,Australia
+298,Pakistan,Sri Lanka,"Wankhede Stadium, Mumbai",Batting Friendly,1,182,219,6,120,223,5,114,Sri Lanka
+299,Netherlands,Bangladesh,"Eden Gardens, Kolkata",Batting Friendly,1,176,168,9,120,172,5,115,Bangladesh
+300,India,Bangladesh,"SCG, Sydney",Seaming,0,170,142,4,120,134,6,120,India
+301,South Africa,Pakistan,"Kensington Oval, Barbados",Batting Friendly,1,168,207,2,120,186,7,120,South Africa
+302,Netherlands,Afghanistan,"Sher-e-Bangla Stadium, Mirpur",Balanced,0,150,158,4,120,154,5,120,Netherlands
+303,Pakistan,Ireland,"Kensington Oval, Barbados",Balanced,0,168,147,7,120,151,3,85,Ireland
+304,Netherlands,Afghanistan,"Wankhede Stadium, Mumbai",Seaming,0,182,165,5,120,169,3,99,Afghanistan
+305,West Indies,Netherlands,"R. Premadasa Stadium, Colombo",Slow / Two-Paced,0,156,167,7,120,168,3,116,Netherlands
+306,South Africa,Sri Lanka,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,134,4,120,137,4,109,Sri Lanka
+307,New Zealand,Bangladesh,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,261,4,120,247,4,120,New Zealand
+308,England,Netherlands,"Lord's, London",Balanced,0,164,185,5,120,186,1,112,Netherlands
+309,West Indies,New Zealand,"Lord's, London",Balanced,0,164,168,4,120,147,8,120,West Indies
+310,West Indies,New Zealand,"Sher-e-Bangla Stadium, Mirpur",Spin Friendly,1,150,100,9,120,101,3,86,New Zealand
+311,Afghanistan,England,"Lord's, London",Balanced,0,164,154,5,120,158,5,99,England
+312,England,Bangladesh,Dubai International Stadium,Balanced,1,160,194,7,120,159,8,120,England
+313,England,Ireland,Dubai International Stadium,Spin Friendly,0,160,213,5,120,178,4,120,England
+314,Netherlands,South Africa,"MCG, Melbourne",Slow / Two-Paced,1,166,171,4,120,157,6,120,Netherlands
+315,Australia,Pakistan,Dubai International Stadium,Spin Friendly,1,160,124,8,120,125,8,110,Pakistan
+316,Afghanistan,England,"MCG, Melbourne",Seaming,0,166,147,6,120,150,6,98,England
+317,Pakistan,Ireland,"Sher-e-Bangla Stadium, Mirpur",Spin Friendly,1,150,171,8,120,139,6,120,Pakistan
+318,New Zealand,South Africa,"Lord's, London",Balanced,0,164,168,3,120,169,4,115,South Africa
+319,South Africa,Bangladesh,Dubai International Stadium,Balanced,1,160,224,5,120,151,9,120,South Africa
+320,South Africa,Bangladesh,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,154,5,120,158,4,101,Bangladesh
+321,West Indies,Australia,"Kensington Oval, Barbados",Balanced,1,168,175,8,120,176,2,88,Australia
+322,West Indies,Netherlands,"Eden Gardens, Kolkata",Seaming,0,176,205,3,120,177,7,120,West Indies
+323,Afghanistan,England,"Kensington Oval, Barbados",Balanced,0,168,212,2,120,218,4,118,England
+324,New Zealand,Sri Lanka,"Wankhede Stadium, Mumbai",Balanced,0,182,222,4,120,222,5,120,Tie
+325,Sri Lanka,New Zealand,"SCG, Sydney",Batting Friendly,0,170,203,4,120,207,5,116,New Zealand
+326,India,Australia,"Wankhede Stadium, Mumbai",Balanced,1,182,237,3,120,239,3,118,Australia
+327,Pakistan,New Zealand,"Wankhede Stadium, Mumbai",Balanced,1,182,216,5,120,221,3,115,New Zealand
+328,England,Pakistan,"Sher-e-Bangla Stadium, Mirpur",Slow / Two-Paced,0,150,118,8,120,119,4,106,Pakistan
+329,Netherlands,Bangladesh,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,0,191,217,6,120,219,5,111,Bangladesh
+330,Australia,Sri Lanka,"Kensington Oval, Barbados",Spin Friendly,0,168,167,7,120,171,4,120,Sri Lanka
+331,Afghanistan,England,Dubai International Stadium,Slow / Two-Paced,1,160,179,6,120,180,1,111,England
+332,Sri Lanka,Afghanistan,"Lord's, London",Batting Friendly,0,164,144,7,120,146,2,81,Afghanistan
+333,Sri Lanka,England,"MCG, Melbourne",Batting Friendly,0,166,95,10,93,96,1,55,England
+334,Australia,Pakistan,"SCG, Sydney",Batting Friendly,1,170,250,3,120,193,7,120,Australia
+335,South Africa,Pakistan,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,120,10,119,122,3,77,Pakistan
+336,Australia,England,"R. Premadasa Stadium, Colombo",Balanced,1,156,249,3,120,211,6,120,Australia
+337,Netherlands,Australia,"M. Chinnaswamy Stadium, Bengaluru",Spin Friendly,1,191,188,7,120,189,3,98,Australia
+338,Australia,Afghanistan,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,226,7,120,216,4,120,Australia
+339,Pakistan,India,"Wankhede Stadium, Mumbai",Balanced,1,182,179,7,120,182,2,88,India
+340,Bangladesh,New Zealand,"R. Premadasa Stadium, Colombo",Spin Friendly,0,156,108,9,120,109,1,71,New Zealand
+341,Australia,New Zealand,"Sher-e-Bangla Stadium, Mirpur",Balanced,1,150,182,2,120,143,5,120,Australia
+342,Netherlands,England,"R. Premadasa Stadium, Colombo",Seaming,1,156,138,1,120,139,4,91,England
+343,Bangladesh,Sri Lanka,"R. Premadasa Stadium, Colombo",Balanced,1,156,172,3,120,132,6,120,Bangladesh
+344,Netherlands,India,"M. Chinnaswamy Stadium, Bengaluru",Batting Friendly,1,191,236,3,120,237,2,107,India
+345,Afghanistan,Netherlands,"Lord's, London",Slow / Two-Paced,0,164,161,7,120,159,6,120,Afghanistan
+346,Australia,Bangladesh,"SCG, Sydney",Slow / Two-Paced,0,170,165,5,120,157,7,120,Australia
+347,Ireland,India,"MCG, Melbourne",Balanced,1,166,166,4,120,167,1,94,India
+348,Australia,Sri Lanka,"Lord's, London",Balanced,0,164,203,4,120,168,2,120,Australia
+349,Afghanistan,Netherlands,"R. Premadasa Stadium, Colombo",Balanced,1,156,162,4,120,99,10,113,Afghanistan
+350,Netherlands,Ireland,"Sher-e-Bangla Stadium, Mirpur",Balanced,0,150,143,6,120,147,8,112,Ireland
+351,England,South Africa,"Sher-e-Bangla Stadium, Mirpur",Batting Friendly,1,150,138,6,120,142,1,77,South Africa
+352,South Africa,India,"Wankhede Stadium, Mumbai",Slow / Two-Paced,1,182,213,4,120,214,2,119,India
+353,England,Ireland,"SCG, Sydney",Seaming,0,170,168,4,120,171,5,115,Ireland
+354,South Africa,Bangladesh,"Eden Gardens, Kolkata",Balanced,1,176,240,6,120,201,5,120,South Africa
+355,Bangladesh,West Indies,"SCG, Sydney",Seaming,0,170,178,6,120,177,9,120,Bangladesh
+356,England,Pakistan,Dubai International Stadium,Batting Friendly,1,160,143,4,120,149,1,89,Pakistan
+357,Pakistan,England,"Wankhede Stadium, Mumbai",Spin Friendly,0,182,159,8,120,165,4,91,England
+358,Bangladesh,South Africa,"R. Premadasa Stadium, Colombo",Spin Friendly,1,156,155,4,120,156,5,103,South Africa
+359,Pakistan,Netherlands,"SCG, Sydney",Balanced,0,170,169,6,120,170,5,112,Netherlands
+360,Sri Lanka,Pakistan,"M. Chinnaswamy Stadium, Bengaluru",Slow / Two-Paced,1,191,141,10,105,147,2,77,Pakistan
